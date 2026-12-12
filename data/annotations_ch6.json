@@ -20,8 +20,7 @@
     "marks": [
       { "quote": "So it was all over at last!", "category": "realism", "sublabel": "Realism: 3rd limited", "why": "ironic false-relief POV", "tier": "core" },
       { "quote": "supreme trial had been passed", "category": "theme", "sublabel": "T: Courage", "why": "premature sense of triumph", "tier": "core" },
-      { "quote": "The red", "category": "motif", "sublabel": "M: Red", "why": "bloody peril minimized", "tier": "core" },
-      { "quote": "difficulties of war had been vanquished", "category": "pers_anthro", "sublabel": "Anthro.", "why": "verb 'vanquished' treats war as foe", "tier": "core" }
+      { "quote": "red, formidable difficulties", "category": "motif", "sublabel": "M: Red", "why": "bloody peril minimized", "tier": "core" }
     ]
   },
   "p44-3": {
@@ -99,8 +98,7 @@
       { "word": "discerned", "def": "spotted clearly" }
     ],
     "marks": [
-      { "quote": "swell in masses", "category": "theme", "sublabel": "T: Nat", "why": "overwhelming unstoppable tide", "tier": "core" },
-      { "quote": "tilted flag speeding forward", "category": "pers_anthro", "sublabel": "Anthro.", "why": "active verb 'speeding' on flag", "tier": "detail" }
+      { "quote": "swell in masses", "category": "theme", "sublabel": "T: Nat", "why": "overwhelming unstoppable tide", "tier": "core" }
     ]
   },
   "p45-5": {
@@ -108,7 +106,6 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "shells, which had ceased to trouble", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'trouble' on shells", "tier": "detail" },
       { "quote": "strange war flowers bursting into fierce bloom", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "ironic deadly beauty", "tier": "core" }
     ]
   },
@@ -121,12 +118,11 @@
     "marks": [
       { "quote": "men groaned", "category": "motif", "sublabel": "M: Noise/Sil", "why": "collective weary moan", "tier": "detail" },
       { "quote": "sullen mood", "category": "realism", "sublabel": "Realism: psych", "why": "exhausted bitter morale", "tier": "detail" },
-      { "quote": "frantic approach", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'frantic' on approach", "tier": "core" },
       { "quote": "slaves toiling in the temple of this god", "category": "theme", "sublabel": "T: Nat", "why": "men trapped as war slaves", "tier": "core" }
     ]
   },
   "p45-7": {
-    "plot": "Men complain lack supports",
+    "plot": "Men gripe: no supports",
     "bracket": false,
     "vocab": [],
     "marks": [
@@ -255,8 +251,7 @@
     "vocab": [],
     "marks": [
       { "quote": "yelled then with fright", "category": "motif", "sublabel": "M: Noise/Sil", "why": "scream of pure terror", "tier": "detail" },
-      { "quote": "like a proverbial chicken", "category": "motif", "sublabel": "M: Animal", "why": "headless panicky bird", "tier": "core" },
-      { "quote": "Destruction threatened him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'threatened' on doom", "tier": "detail" }
+      { "quote": "like a proverbial chicken", "category": "motif", "sublabel": "M: Animal", "why": "headless panicky bird", "tier": "core" }
     ]
   },
   "p47-4": {
@@ -461,7 +456,7 @@
     ]
   },
   "p50-3": {
-    "plot": "H wants scold general",
+    "plot": "H angry at Gen",
     "bracket": false,
     "vocab": [],
     "marks": [
@@ -484,8 +479,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "slim youth on a fine chestnut horse", "category": "motif", "sublabel": "M: Youth/Mat", "why": "young rider contrasts H", "tier": "core" },
-      { "quote": "swift words", "category": "pers_anthro", "sublabel": "Pers.", "why": "adj 'swift' gives words speed", "tier": "core" }
+      { "quote": "slim youth on a fine chestnut horse", "category": "motif", "sublabel": "M: Youth/Mat", "why": "young rider contrasts H", "tier": "core" }
     ]
   },
   "p50-6": {
@@ -543,7 +537,6 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "His excitement made his horse plunge", "category": "pers_anthro", "sublabel": "Anthro.", "why": "verb 'made' gives emotion force", "tier": "detail" },
       { "quote": "merrily kicked and swore at it", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "crude unheroic celebration", "tier": "core" },
       { "quote": "carnival of joy on horseback", "category": "theme", "sublabel": "T: Courage", "why": "ironic contrast to H's shame", "tier": "core" }
     ]

@@ -56,8 +56,7 @@
     "vocab": [],
     "marks": [
       { "quote": "brown swarm", "category": "motif", "sublabel": "M: Animal", "why": "enemy like insects", "tier": "core" },
-      { "quote": "shrill yells", "category": "motif", "sublabel": "M: Noise/Sil", "why": "piercing rebel cry", "tier": "detail" },
-      { "quote": "flag, tilted forward, sped", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'sped' on flag", "tier": "detail" }
+      { "quote": "shrill yells", "category": "motif", "sublabel": "M: Noise/Sil", "why": "piercing rebel cry", "tier": "detail" }
     ]
   },
   "p38-2": {
@@ -298,7 +297,6 @@
       { "quote": "dropped here and there like bundles", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "death looks like cargo", "tier": "core" },
       { "quote": "blood stream widely down his face", "category": "motif", "sublabel": "M: Red", "why": "graphic wound image", "tier": "core" },
       { "quote": "“Oh!” he said, and ran", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "unheroic plain reaction", "tier": "detail" },
-      { "quote": "mute, indefinite reproach", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'mute' on reproach", "tier": "core" },
       { "quote": "knee joint splintered", "category": "realism", "sublabel": "Realism: gritty", "why": "raw physical trauma", "tier": "detail" }
     ]
   },
@@ -469,7 +467,6 @@
       { "word": "tranquilly", "def": "peacefully, calmly" }
     ],
     "marks": [
-      { "quote": "blue, pure sky", "category": "pers_anthro", "sublabel": "Pers.", "why": "moral adj 'pure' on sky", "tier": "core" },
       { "quote": "Nature had gone tranquilly on with her golden process", "category": "theme", "sublabel": "T: Nat", "why": "indifferent natural world", "tier": "core" },
       { "quote": "so much devilment", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "war contrasts peaceful sky", "tier": "detail" }
     ]

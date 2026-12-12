@@ -89,7 +89,7 @@
       { "word": "stupendous", "def": "vast, astonishing" }
     ],
     "marks": [
-      { "quote": "eloquent being", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'eloquent' on noise", "tier": "core" }
+      { "quote": "noise was as the voice of an eloquent being", "category": "motif", "sublabel": "M: Noise/Sil", "why": "battle din narrates scenes", "tier": "core" }
     ]
   },
   "p57-10": {
@@ -108,7 +108,7 @@
       { "word": "regardant", "def": "gazing intently" }
     ],
     "marks": [
-      { "quote": "voices of cannon shook him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human voice verb 'shook' him", "tier": "core" },
+      { "quote": "voices of cannon shook him", "category": "motif", "sublabel": "M: Noise/Sil", "why": "booming cannon vibration", "tier": "core" },
       { "quote": "played havoc with his ears", "category": "motif", "sublabel": "M: Noise/Sil", "why": "overwhelming gunfire surges", "tier": "detail" }
     ]
   },
@@ -139,7 +139,7 @@
     ]
   },
   "p58-4": {
-    "plot": "H feels corpse intruder",
+    "plot": "H feels like intruder",
     "bracket": false,
     "vocab": [
       { "word": "apprehension", "def": "anxious dread" }
@@ -387,8 +387,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "humble admiration", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'humble' on breath", "tier": "core" },
-      { "quote": "looked at the youth for encouragement", "category": "motif", "sublabel": "M: Bro", "why": "seeks comrade connection", "tier": "detail" }
+      { "quote": "humble admiration", "category": "motif", "sublabel": "M: Bro", "why": "selfless pride in comrades", "tier": "core" }
     ]
   },
   "p61-3": {
@@ -449,7 +448,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "“I—I—that is—why—I—”", "category": "motif", "sublabel": "M: Noise/Sil", "why": "guilt breaks speech", "tier": "core" }
+      { "quote": "“I—I—that is—why—I—”", "category": "realism", "sublabel": "Realism: syntax/mood", "why": "broken stammer shows guilty panic", "tier": "core" }
     ]
   },
   "p61-10": {

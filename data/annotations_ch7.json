@@ -119,7 +119,6 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "disturbed foliages", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'disturbed' on leaves", "tier": "detail" },
       { "quote": "waved their arms and turned their face leaves", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'waved/turned'", "tier": "core" }
     ]
   },
@@ -144,7 +143,7 @@
     ]
   },
   "p54-4": {
-    "plot": "H views nature peaceful",
+    "plot": "H sees peaceful nature",
     "bracket": false,
     "vocab": [
       { "word": "aversion", "def": "strong dislike" }
