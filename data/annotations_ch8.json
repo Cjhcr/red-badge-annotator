@@ -6,8 +6,8 @@
       { "word": "devotional", "def": "worshipful, prayerful" }
     ],
     "marks": [
-      { "quote": "trees began softly to sing a hymn", "category": "pers_anthro", "sublabel": "Pers.", "why": "trees chant evening song", "tier": "core" },
-      { "quote": "bowed their beaks and were making a devotional pause", "category": "pers_anthro", "sublabel": "Anthro.", "why": "insects pray respectfully", "tier": "core" },
+      { "quote": "trees began softly to sing a hymn", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'sing' on trees", "tier": "core" },
+      { "quote": "bowed their beaks and were making a devotional pause", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'bowed' in prayer", "tier": "core" },
       { "quote": "silence save for the chanted chorus", "category": "motif", "sublabel": "M: Noise/Sil", "why": "calm precedes battle roar", "tier": "detail" }
     ]
   },
@@ -29,6 +29,7 @@
       { "word": "medley", "def": "jumbled mixture" }
     ],
     "marks": [
+      { "quote": "The youth stopped.", "category": "realism", "sublabel": "Realism: syntax/mood", "why": "abrupt short syntax stuns pace", "tier": "detail" },
       { "quote": "ripping sound of musketry and the breaking crash", "category": "motif", "sublabel": "M: Noise/Sil", "why": "violent tearing sounds", "tier": "core" }
     ]
   },
@@ -46,8 +47,8 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "forest had stopped its music, as if at last becoming capable of hearing", "category": "pers_anthro", "sublabel": "Anthro.", "why": "woods pause to eavesdrop", "tier": "core" },
-      { "quote": "trees hushed and stood motionless", "category": "pers_anthro", "sublabel": "Pers.", "why": "trees freeze silently", "tier": "detail" },
+      { "quote": "forest had stopped its music, as if at last becoming capable of hearing", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'hearing' on forest", "tier": "core" },
+      { "quote": "trees hushed and stood motionless", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'hushed/stood'", "tier": "detail" },
       { "quote": "crackle and clatter and earthshaking thunder", "category": "motif", "sublabel": "M: Noise/Sil", "why": "deafening multi-layered din", "tier": "detail" }
     ]
   },
@@ -88,7 +89,7 @@
       { "word": "stupendous", "def": "vast, astonishing" }
     ],
     "marks": [
-      { "quote": "noise was as the voice of an eloquent being", "category": "pers_anthro", "sublabel": "Anthro.", "why": "noise narrates like speaker", "tier": "core" }
+      { "quote": "eloquent being", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'eloquent' on noise", "tier": "core" }
     ]
   },
   "p57-10": {
@@ -96,7 +97,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "Trees, confronting him, stretched out their arms and forbade him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "trees block like guards", "tier": "core" },
+      { "quote": "Trees, confronting him, stretched out their arms and forbade him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'stretched/forbade'", "tier": "core" },
       { "quote": "Nature could not be quite ready to kill him", "category": "theme", "sublabel": "T: Nat", "why": "feels toyed with by fate", "tier": "core" }
     ]
   },
@@ -107,7 +108,7 @@
       { "word": "regardant", "def": "gazing intently" }
     ],
     "marks": [
-      { "quote": "voices of cannon shook him", "category": "pers_anthro", "sublabel": "Pers.", "why": "cannons speak forcefully", "tier": "core" },
+      { "quote": "voices of cannon shook him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human voice verb 'shook' him", "tier": "core" },
       { "quote": "played havoc with his ears", "category": "motif", "sublabel": "M: Noise/Sil", "why": "overwhelming gunfire surges", "tier": "detail" }
     ]
   },
@@ -134,7 +135,7 @@
     "vocab": [],
     "marks": [
       { "quote": "newspaper, folded up, lay in the dirt", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "mundane trash among dead", "tier": "detail" },
-      { "quote": "corpses keeping mournful company", "category": "pers_anthro", "sublabel": "Pers.", "why": "dead bodies act as companions", "tier": "core" }
+      { "quote": "mournful company", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'mournful' on corpses", "tier": "core" }
     ]
   },
   "p58-4": {
@@ -156,8 +157,8 @@
     ],
     "marks": [
       { "quote": "blood-stained crowd", "category": "motif", "sublabel": "M: Red", "why": "bloodied stream of wounded", "tier": "core" },
-      { "quote": "courageous words of the artillery", "category": "pers_anthro", "sublabel": "Pers.", "why": "cannons speak bravely", "tier": "detail" },
-      { "quote": "spiteful sentences of the musketry", "category": "pers_anthro", "sublabel": "Pers.", "why": "rifles spit angry words", "tier": "core" },
+      { "quote": "courageous words of the artillery", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'courageous' on guns", "tier": "detail" },
+      { "quote": "spiteful sentences of the musketry", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'spiteful' on shots", "tier": "core" },
       { "quote": "red cheers", "category": "motif", "sublabel": "M: Red", "why": "blood-tinged battle shouts", "tier": "detail" }
     ]
   },
@@ -271,7 +272,8 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "followed by howls", "category": "motif", "sublabel": "M: Noise/Sil", "why": "cries of trampled wounded", "tier": "core" }
+      { "quote": "followed by howls", "category": "motif", "sublabel": "M: Noise/Sil", "why": "cries of trampled wounded", "tier": "core" },
+      { "quote": "The melancholy march", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'melancholy' on march", "tier": "core" }
     ]
   },
   "p60-1": {
@@ -279,7 +281,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "bustling batteries", "category": "pers_anthro", "sublabel": "Pers.", "why": "guns hurry like busy crowd", "tier": "detail" },
+      { "quote": "bustling batteries", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'bustling' on guns", "tier": "detail" },
       { "quote": "swinging and thumping", "category": "motif", "sublabel": "M: Noise/Sil", "why": "heavy chaotic rumble", "tier": "core" }
     ]
   },
@@ -385,7 +387,8 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "humble admiration", "category": "motif", "sublabel": "M: Bro", "why": "selfless pride in comrades", "tier": "core" }
+      { "quote": "humble admiration", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'humble' on breath", "tier": "core" },
+      { "quote": "looked at the youth for encouragement", "category": "motif", "sublabel": "M: Bro", "why": "seeks comrade connection", "tier": "detail" }
     ]
   },
   "p61-3": {

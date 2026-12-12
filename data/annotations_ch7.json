@@ -7,7 +7,7 @@
     ],
     "marks": [
       { "quote": "cringed as if discovered in a crime", "category": "theme", "sublabel": "T: Manliness", "why": "guilt and shame hit H", "tier": "core" },
-      { "quote": "imbecile line had remained and become victors", "category": "realism", "sublabel": "Realism: psych", "why": "bitter irony hurts H's ego", "tier": "core" },
+      { "quote": "imbecile line had remained and become victors", "category": "realism", "sublabel": "Realism: 3rd limited", "why": "bitter limited POV irony", "tier": "core" },
       { "quote": "hear cheering", "category": "motif", "sublabel": "M: Noise/Sil", "why": "victory cheers mock H", "tier": "detail" }
     ]
   },
@@ -16,7 +16,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "yellow fog lay wallowing", "category": "pers_anthro", "sublabel": "Pers.", "why": "smoke rolls like creature", "tier": "detail" },
+      { "quote": "yellow fog lay wallowing", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'wallowing' on fog", "tier": "detail" },
       { "quote": "clatter of musketry", "category": "motif", "sublabel": "M: Noise/Sil", "why": "distant sharp gunfire", "tier": "core" }
     ]
   },
@@ -57,7 +57,7 @@
     ],
     "marks": [
       { "quote": "line had withstood the blows and won", "category": "theme", "sublabel": "T: Courage", "why": "untrained peers stood firm", "tier": "detail" },
-      { "quote": "enlightened man who looks afar", "category": "motif", "sublabel": "M: Youth/Mat", "why": "arrogant immature delusion", "tier": "core" },
+      { "quote": "enlightened man who looks afar in the dark", "category": "realism", "sublabel": "Realism: 3rd limited", "why": "self-deluded limited POV", "tier": "core" },
       { "quote": "great anger against his comrades", "category": "realism", "sublabel": "Realism: psych", "why": "projects guilt onto peers", "tier": "core" }
     ]
   },
@@ -78,7 +78,8 @@
     "vocab": [],
     "marks": [
       { "quote": "pity himself acutely", "category": "realism", "sublabel": "Realism: psych", "why": "intense self-pity", "tier": "core" },
-      { "quote": "feet of an iron injustice", "category": "pers_anthro", "sublabel": "Pers.", "why": "injustice crushes him", "tier": "detail" }
+      { "quote": "trodden beneath the feet of an iron injustice", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'trodden' by injustice", "tier": "detail" },
+      { "quote": "hateful circumstances", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'hateful' on events", "tier": "core" }
     ]
   },
   "p53-4": {
@@ -108,8 +109,8 @@
       { "word": "conciliate", "def": "pacify, win over" }
     ],
     "marks": [
-      { "quote": "creepers, catching against his legs, cried out harshly", "category": "pers_anthro", "sublabel": "Anthro.", "why": "vines scream like guards", "tier": "core" },
-      { "quote": "swishing saplings tried to make known his presence", "category": "pers_anthro", "sublabel": "Anthro.", "why": "trees betray H intentionally", "tier": "core" },
+      { "quote": "creepers, catching against his legs, cried out harshly", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'cried out' on vines", "tier": "core" },
+      { "quote": "swishing saplings tried to make known his presence", "category": "pers_anthro", "sublabel": "Anthro.", "why": "verb 'tried' gives trees intent", "tier": "core" },
       { "quote": "always calling", "category": "motif", "sublabel": "M: Noise/Sil", "why": "noisy woods expose H", "tier": "detail" }
     ]
   },
@@ -118,8 +119,8 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "embraces of trees and vines", "category": "pers_anthro", "sublabel": "Pers.", "why": "plants embrace like lovers", "tier": "detail" },
-      { "quote": "disturbed foliages waved their arms and turned their face leaves", "category": "pers_anthro", "sublabel": "Anthro.", "why": "leaves gesture & stare", "tier": "core" }
+      { "quote": "disturbed foliages", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'disturbed' on leaves", "tier": "detail" },
+      { "quote": "waved their arms and turned their face leaves", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'waved/turned'", "tier": "core" }
     ]
   },
   "p54-2": {
@@ -130,8 +131,8 @@
     ],
     "marks": [
       { "quote": "sound of musketry grew faint", "category": "motif", "sublabel": "M: Noise/Sil", "why": "battle fades into peace", "tier": "detail" },
-      { "quote": "seemed to be grinding their teeth", "category": "pers_anthro", "sublabel": "Anthro.", "why": "insects grind teeth", "tier": "core" },
-      { "quote": "impudent head", "category": "pers_anthro", "sublabel": "Pers.", "why": "bird acts cheeky", "tier": "detail" }
+      { "quote": "seemed to be grinding their teeth", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'grinding' on insects", "tier": "core" },
+      { "quote": "impudent head", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'impudent' on bird", "tier": "detail" }
     ]
   },
   "p54-3": {
@@ -139,7 +140,7 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "Nature had no ears", "category": "pers_anthro", "sublabel": "Pers.", "why": "nature ignores human battle", "tier": "core" }
+      { "quote": "Nature had no ears", "category": "pers_anthro", "sublabel": "Anthro.", "why": "verb 'had' human ears on Nature", "tier": "core" }
     ]
   },
   "p54-4": {
@@ -150,8 +151,9 @@
     ],
     "marks": [
       { "quote": "religion of peace", "category": "theme", "sublabel": "T: Nat", "why": "romanticizes nature falsely", "tier": "detail" },
-      { "quote": "if its timid eyes were compelled to see blood", "category": "motif", "sublabel": "M: Red", "why": "blood contrasts calm woods", "tier": "detail" },
-      { "quote": "Nature to be a woman with a deep aversion to tragedy", "category": "pers_anthro", "sublabel": "Anthro.", "why": "Nature as gentle woman", "tier": "core" }
+      { "quote": "timid eyes", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'timid' on field", "tier": "detail" },
+      { "quote": "see blood", "category": "motif", "sublabel": "M: Red", "why": "blood contrasts calm woods", "tier": "detail" },
+      { "quote": "Nature to be a woman with a deep aversion to tragedy", "category": "pers_anthro", "sublabel": "Anthro.", "why": "Nature acts w/ human aversion", "tier": "core" }
     ]
   },
   "p54-5": {
@@ -161,7 +163,7 @@
       { "word": "trepidation", "def": "nervous fear" }
     ],
     "marks": [
-      { "quote": "jovial squirrel", "category": "pers_anthro", "sublabel": "Anthro.", "why": "squirrel given cheerful mood", "tier": "detail" },
+      { "quote": "jovial squirrel", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'jovial' on squirrel", "tier": "detail" },
       { "quote": "ran with chattering fear", "category": "motif", "sublabel": "M: Animal", "why": "animal instinct to flee", "tier": "core" }
     ]
   },
@@ -174,7 +176,7 @@
     "marks": [
       { "quote": "Nature had given him a sign", "category": "theme", "sublabel": "T: Nat", "why": "uses Darwinian instinct excuse", "tier": "core" },
       { "quote": "taken to his legs without ado", "category": "theme", "sublabel": "T: Self-pres", "why": "animal survival justifies H", "tier": "core" },
-      { "quote": "She re-enforced his argument", "category": "pers_anthro", "sublabel": "Anthro.", "why": "Nature backs H's excuse", "tier": "detail" }
+      { "quote": "She re-enforced his argument", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 're-enforced'", "tier": "detail" }
     ]
   },
   "p54-7": {
@@ -249,7 +251,7 @@
       { "word": "aggravatingly", "def": "annoyingly, irritatingly" }
     ],
     "marks": [
-      { "quote": "branches, pushing against him, threatened", "category": "pers_anthro", "sublabel": "Pers.", "why": "trees shove H at corpse", "tier": "core" },
+      { "quote": "branches, pushing against him, threatened", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'pushing/threatened'", "tier": "core" },
       { "quote": "subtle suggestion to touch the corpse", "category": "realism", "sublabel": "Realism: psych", "why": "morbid impulse amid fear", "tier": "detail" }
     ]
   },
@@ -288,7 +290,8 @@
       { "word": "soughingly", "def": "with sighing sound" }
     ],
     "marks": [
-      { "quote": "sad silence was upon the little guarding edifice", "category": "pers_anthro", "sublabel": "Pers.", "why": "chapel mourns in silence", "tier": "core" }
+      { "quote": "sad silence", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'sad' on silence", "tier": "core" },
+      { "quote": "guarding edifice", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'guarding' on trees", "tier": "detail" }
     ]
   }
 }

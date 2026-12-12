@@ -8,7 +8,14 @@ const ALLOWED_SUBLABELS = {
   pers_anthro: new Set(['Pers.', 'Anthro.']),
   theme: new Set(['T: Courage', 'T: Self-pres', 'T: Nat', 'T: Manliness']),
   motif: new Set(['M: Youth/Mat', 'M: Noise/Sil', 'M: Animal', 'M: Bro', 'M: Red']),
-  realism: new Set(['Realism: dialect', 'Realism: psych', 'Realism: gritty', 'Realism: anti-rom.']),
+  realism: new Set([
+    'Realism: dialect',
+    'Realism: psych',
+    'Realism: gritty',
+    'Realism: anti-rom.',
+    'Realism: 3rd limited',
+    'Realism: syntax/mood',
+  ]),
 };
 
 const ANIMAL_BAN_RE = /\b(cow|dogs|parrot|sheeplike|animal-like|rabbit|chicken|panther|lamblike|dragons|monster)\b/i;
