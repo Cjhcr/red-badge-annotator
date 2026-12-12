@@ -1,0 +1,294 @@
+{
+  "p52-1": {
+    "plot": "H cringes at victory",
+    "bracket": true,
+    "vocab": [
+      { "word": "imbecile", "def": "stupid, foolish" }
+    ],
+    "marks": [
+      { "quote": "cringed as if discovered in a crime", "category": "theme", "sublabel": "T: Manliness", "why": "guilt and shame hit H", "tier": "core" },
+      { "quote": "imbecile line had remained and become victors", "category": "realism", "sublabel": "Realism: psych", "why": "bitter irony hurts H's ego", "tier": "core" },
+      { "quote": "hear cheering", "category": "motif", "sublabel": "M: Noise/Sil", "why": "victory cheers mock H", "tier": "detail" }
+    ]
+  },
+  "p52-2": {
+    "plot": "Yellow fog covers fight",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "yellow fog lay wallowing", "category": "pers_anthro", "sublabel": "Pers.", "why": "smoke rolls like creature", "tier": "detail" },
+      { "quote": "clatter of musketry", "category": "motif", "sublabel": "M: Noise/Sil", "why": "distant sharp gunfire", "tier": "core" }
+    ]
+  },
+  "p52-3": {
+    "plot": "H feels oddly wronged",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "felt that he had been wronged", "category": "realism", "sublabel": "Realism: psych", "why": "absurd self-victimization", "tier": "core" }
+    ]
+  },
+  "p52-4": {
+    "plot": "H rationalizes his flight",
+    "bracket": true,
+    "vocab": [
+      { "word": "sagacious", "def": "wise and shrewd" }
+    ],
+    "marks": [
+      { "quote": "duty of every little piece to rescue itself", "category": "theme", "sublabel": "T: Self-pres", "why": "excuses cowardice as duty", "tier": "core" },
+      { "quote": "according to very correct and commendable rules", "category": "realism", "sublabel": "Realism: psych", "why": "self-deceptive moral logic", "tier": "core" },
+      { "quote": "work of a master’s legs", "category": "theme", "sublabel": "T: Courage", "why": "mocks cowardice as strategy", "tier": "detail" }
+    ]
+  },
+  "p52-5": {
+    "plot": "H recalls surviving Reg",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "Thoughts of his comrades", "category": "motif", "sublabel": "M: Bro", "why": "broken bond haunts H", "tier": "core" },
+      { "quote": "The brittle blue", "category": "motif", "sublabel": "M: Bro", "why": "fragile union line", "tier": "detail" }
+    ]
+  },
+  "p53-1": {
+    "plot": "H blames peers' stupidity",
+    "bracket": false,
+    "vocab": [
+      { "word": "deliberation", "def": "careful thought" }
+    ],
+    "marks": [
+      { "quote": "line had withstood the blows and won", "category": "theme", "sublabel": "T: Courage", "why": "untrained peers stood firm", "tier": "detail" },
+      { "quote": "enlightened man who looks afar", "category": "motif", "sublabel": "M: Youth/Mat", "why": "arrogant immature delusion", "tier": "core" },
+      { "quote": "great anger against his comrades", "category": "realism", "sublabel": "Realism: psych", "why": "projects guilt onto peers", "tier": "core" }
+    ]
+  },
+  "p53-2": {
+    "plot": "H fears camp mockery",
+    "bracket": false,
+    "vocab": [
+      { "word": "derision", "def": "mocking laughter" }
+    ],
+    "marks": [
+      { "quote": "heard howls of derision", "category": "motif", "sublabel": "M: Noise/Sil", "why": "imagined mocking yells", "tier": "detail" },
+      { "quote": "when later he appeared in camp", "category": "theme", "sublabel": "T: Manliness", "why": "dreads social disgrace", "tier": "core" }
+    ]
+  },
+  "p53-3": {
+    "plot": "H pities himself deeply",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "pity himself acutely", "category": "realism", "sublabel": "Realism: psych", "why": "intense self-pity", "tier": "core" },
+      { "quote": "feet of an iron injustice", "category": "pers_anthro", "sublabel": "Pers.", "why": "injustice crushes him", "tier": "detail" }
+    ]
+  },
+  "p53-4": {
+    "plot": "H feels trapped criminal",
+    "bracket": false,
+    "vocab": [
+      { "word": "loweringly", "def": "scowling gloomily" }
+    ],
+    "marks": [
+      { "quote": "animal-like rebellion", "category": "motif", "sublabel": "M: Animal", "why": "sullen cornered instinct", "tier": "core" },
+      { "quote": "guilt little and his punishment great", "category": "theme", "sublabel": "T: Nat", "why": "blames fate not self", "tier": "core" }
+    ]
+  },
+  "p53-5": {
+    "plot": "H hides in woods",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "resolved to bury himself", "category": "theme", "sublabel": "T: Self-pres", "why": "seeks shelter from shame", "tier": "detail" },
+      { "quote": "crackling shots which were to him like voices", "category": "motif", "sublabel": "M: Noise/Sil", "why": "gunfire sounds accuse him", "tier": "core" }
+    ]
+  },
+  "p53-6": {
+    "plot": "Bushes expose H loudly",
+    "bracket": false,
+    "vocab": [
+      { "word": "conciliate", "def": "pacify, win over" }
+    ],
+    "marks": [
+      { "quote": "creepers, catching against his legs, cried out harshly", "category": "pers_anthro", "sublabel": "Anthro.", "why": "vines scream like guards", "tier": "core" },
+      { "quote": "swishing saplings tried to make known his presence", "category": "pers_anthro", "sublabel": "Anthro.", "why": "trees betray H intentionally", "tier": "core" },
+      { "quote": "always calling", "category": "motif", "sublabel": "M: Noise/Sil", "why": "noisy woods expose H", "tier": "detail" }
+    ]
+  },
+  "p54-1": {
+    "plot": "Foliage exposes H's flight",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "embraces of trees and vines", "category": "pers_anthro", "sublabel": "Pers.", "why": "plants embrace like lovers", "tier": "detail" },
+      { "quote": "disturbed foliages waved their arms and turned their face leaves", "category": "pers_anthro", "sublabel": "Anthro.", "why": "leaves gesture & stare", "tier": "core" }
+    ]
+  },
+  "p54-2": {
+    "plot": "Quiet wildlife replaces gunfire",
+    "bracket": false,
+    "vocab": [
+      { "word": "impudent", "def": "cheeky, bold" }
+    ],
+    "marks": [
+      { "quote": "sound of musketry grew faint", "category": "motif", "sublabel": "M: Noise/Sil", "why": "battle fades into peace", "tier": "detail" },
+      { "quote": "seemed to be grinding their teeth", "category": "pers_anthro", "sublabel": "Anthro.", "why": "insects grind teeth", "tier": "core" },
+      { "quote": "impudent head", "category": "pers_anthro", "sublabel": "Pers.", "why": "bird acts cheeky", "tier": "detail" }
+    ]
+  },
+  "p54-3": {
+    "plot": "Nature ignores distant war",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "Nature had no ears", "category": "pers_anthro", "sublabel": "Pers.", "why": "nature ignores human battle", "tier": "core" }
+    ]
+  },
+  "p54-4": {
+    "plot": "H views nature peaceful",
+    "bracket": false,
+    "vocab": [
+      { "word": "aversion", "def": "strong dislike" }
+    ],
+    "marks": [
+      { "quote": "religion of peace", "category": "theme", "sublabel": "T: Nat", "why": "romanticizes nature falsely", "tier": "detail" },
+      { "quote": "if its timid eyes were compelled to see blood", "category": "motif", "sublabel": "M: Red", "why": "blood contrasts calm woods", "tier": "detail" },
+      { "quote": "Nature to be a woman with a deep aversion to tragedy", "category": "pers_anthro", "sublabel": "Anthro.", "why": "Nature as gentle woman", "tier": "core" }
+    ]
+  },
+  "p54-5": {
+    "plot": "Squirrel flees pine cone",
+    "bracket": false,
+    "vocab": [
+      { "word": "trepidation", "def": "nervous fear" }
+    ],
+    "marks": [
+      { "quote": "jovial squirrel", "category": "pers_anthro", "sublabel": "Anthro.", "why": "squirrel given cheerful mood", "tier": "detail" },
+      { "quote": "ran with chattering fear", "category": "motif", "sublabel": "M: Animal", "why": "animal instinct to flee", "tier": "core" }
+    ]
+  },
+  "p54-6": {
+    "plot": "Squirrel validates H's flight",
+    "bracket": true,
+    "vocab": [
+      { "word": "ado", "def": "fuss or delay" }
+    ],
+    "marks": [
+      { "quote": "Nature had given him a sign", "category": "theme", "sublabel": "T: Nat", "why": "uses Darwinian instinct excuse", "tier": "core" },
+      { "quote": "taken to his legs without ado", "category": "theme", "sublabel": "T: Self-pres", "why": "animal survival justifies H", "tier": "core" },
+      { "quote": "She re-enforced his argument", "category": "pers_anthro", "sublabel": "Anthro.", "why": "Nature backs H's excuse", "tier": "detail" }
+    ]
+  },
+  "p54-7": {
+    "plot": "H avoids oily swamp",
+    "bracket": false,
+    "vocab": [
+      { "word": "mire", "def": "deep wet mud" }
+    ],
+    "marks": [
+      { "quote": "watch his feet to keep from the oily mire", "category": "realism", "sublabel": "Realism: gritty", "why": "muddy physical obstacle", "tier": "core" }
+    ]
+  },
+  "p55-1": {
+    "plot": "Animal kills fish nearby",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "small animal pounce in and emerge directly with a gleaming fish", "category": "theme", "sublabel": "T: Nat", "why": "nature is predator vs prey", "tier": "core" }
+    ]
+  },
+  "p55-2": {
+    "plot": "H enters deeper thickets",
+    "bracket": false,
+    "vocab": [
+      { "word": "obscurity", "def": "dark hiddenness" }
+    ],
+    "marks": [
+      { "quote": "drowned the sounds of cannon", "category": "motif", "sublabel": "M: Noise/Sil", "why": "woods silence war sounds", "tier": "core" }
+    ]
+  },
+  "p55-3": {
+    "plot": "H enters forest chapel",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "boughs made a chapel", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "ironic sacred setting before corpse", "tier": "core" }
+    ]
+  },
+  "p55-4": {
+    "plot": "H stops in horror",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "horror-stricken at the sight of a thing", "category": "realism", "sublabel": "Realism: psych", "why": "corpse reduced to a 'thing'", "tier": "core" }
+    ]
+  },
+  "p55-5": {
+    "plot": "H finds rotting corpse",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      { "quote": "faded to a melancholy shade of green", "category": "realism", "sublabel": "Realism: gritty", "why": "decay strips uniform glory", "tier": "detail" },
+      { "quote": "hue to be seen on the side of a dead fish", "category": "motif", "sublabel": "M: Animal", "why": "dead man like rotting fish", "tier": "core" },
+      { "quote": "Its red had changed to an appalling yellow", "category": "motif", "sublabel": "M: Red", "why": "life's red rots to yellow", "tier": "core" },
+      { "quote": "little ants. One was trundling some sort of bundle along the upper lip", "category": "theme", "sublabel": "T: Nat", "why": "nature devours dead hero", "tier": "core" }
+    ]
+  },
+  "p55-6": {
+    "plot": "H backs away terrified",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "gave a shriek", "category": "motif", "sublabel": "M: Noise/Sil", "why": "scream breaks chapel silence", "tier": "detail" },
+      { "quote": "dead man and the living man exchanged a long look", "category": "realism", "sublabel": "Realism: psych", "why": "confronts own mortality", "tier": "core" },
+      { "quote": "body might spring up and stealthily pursue him", "category": "theme", "sublabel": "T: Self-pres", "why": "irrational guilt terror", "tier": "detail" }
+    ]
+  },
+  "p55-7": {
+    "plot": "Branches push H closer",
+    "bracket": false,
+    "vocab": [
+      { "word": "aggravatingly", "def": "annoyingly, irritatingly" }
+    ],
+    "marks": [
+      { "quote": "branches, pushing against him, threatened", "category": "pers_anthro", "sublabel": "Pers.", "why": "trees shove H at corpse", "tier": "core" },
+      { "quote": "subtle suggestion to touch the corpse", "category": "realism", "sublabel": "Realism: psych", "why": "morbid impulse amid fear", "tier": "detail" }
+    ]
+  },
+  "p55-8": {
+    "plot": "H breaks free, flees",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "burst the bonds", "category": "theme", "sublabel": "T: Self-pres", "why": "panic breaks paralysis", "tier": "core" }
+    ]
+  },
+  "p56-1": {
+    "plot": "Ants swarm corpse face",
+    "bracket": false,
+    "vocab": [
+      { "word": "venturing", "def": "daring to approach" }
+    ],
+    "marks": [
+      { "quote": "black ants swarming greedily", "category": "motif", "sublabel": "M: Animal", "why": "insects feast indifferently", "tier": "core" },
+      { "quote": "horribly near to the eyes", "category": "realism", "sublabel": "Realism: gritty", "why": "gruesome decay detail", "tier": "detail" }
+    ]
+  },
+  "p56-2": {
+    "plot": "H fears corpse squawks",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      { "quote": "breathless and panting", "category": "theme", "sublabel": "T: Self-pres", "why": "exhausted flight response", "tier": "detail" },
+      { "quote": "dead throat and squawk after him", "category": "motif", "sublabel": "M: Noise/Sil", "why": "hallucinates accusing voice", "tier": "core" }
+    ]
+  },
+  "p56-3": {
+    "plot": "Chapel trees stand silent",
+    "bracket": false,
+    "vocab": [
+      { "word": "soughingly", "def": "with sighing sound" }
+    ],
+    "marks": [
+      { "quote": "sad silence was upon the little guarding edifice", "category": "pers_anthro", "sublabel": "Pers.", "why": "chapel mourns in silence", "tier": "core" }
+    ]
+  }
+}

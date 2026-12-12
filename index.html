@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>The Red Badge of Courage (Chapters 5–8) — 書頁鏡像標註</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-row topbar-brand-row">
+        <div class="brand">
+          <h1 class="brand-title">The Red Badge of Courage</h1>
+          <div class="brand-meta-group">
+            <span class="brand-meta">Chapters 5–8</span>
+            <span class="brand-meta">Collins Classics, pp. 37–61</span>
+          </div>
+        </div>
+
+        <div class="search-box" role="search">
+          <label class="sr-only" for="searchInput">搜尋書中詞句快速跳頁</label>
+          <input id="searchInput" type="search" placeholder="輸入書上任 2+ 個字快速對頁 (例: red rage, squirrel)" autocomplete="off">
+          <div id="searchResults" class="search-results" hidden></div>
+        </div>
+
+        <div class="toolbar-actions">
+          <button type="button" id="themeToggleBtn" class="btn btn-ghost" title="切換明暗主題">主題: 自動</button>
+          <button type="button" id="colorsBtn" class="btn btn-ghost">色碼設定</button>
+          <button type="button" id="rubricBtn" class="btn btn-ghost">規則與縮寫</button>
+        </div>
+      </div>
+
+      <div class="topbar-row nav-row">
+        <div class="chapter-group" aria-label="章節跳轉">
+          <button type="button" class="btn btn-chip chap-btn" data-chapter="5">Ch. 5 (37–43)</button>
+          <button type="button" class="btn btn-chip chap-btn" data-chapter="6">Ch. 6 (44–51)</button>
+          <button type="button" class="btn btn-chip chap-btn" data-chapter="7">Ch. 7 (52–56)</button>
+          <button type="button" class="btn btn-chip chap-btn" data-chapter="8">Ch. 8 (57–61)</button>
+        </div>
+
+        <div class="pager-controls">
+          <button type="button" id="prevPageBtn" class="btn btn-outline" aria-label="上一頁">上一頁</button>
+          <span id="currentPageLabel" class="page-readout">p. 37</span>
+          <button type="button" id="nextPageBtn" class="btn btn-outline" aria-label="下一頁">下一頁</button>
+          <button type="button" id="donePageBtn" class="btn btn-done" aria-pressed="false">標記已抄完</button>
+          <span id="progressBadge" class="progress-badge">0 / 25</span>
+        </div>
+      </div>
+
+      <nav class="page-strip" id="pageStrip" aria-label="頁碼導覽"></nav>
+
+      <div class="topbar-row filter-row">
+        <div class="segmented" role="group" aria-label="標註密度模式">
+          <button type="button" class="seg-btn" id="modeCoreBtn" data-tier="core" aria-pressed="false">核心必標 Core</button>
+          <button type="button" class="seg-btn is-active" id="modeFullBtn" data-tier="all" aria-pressed="true">全細節 Full</button>
+        </div>
+
+        <div class="color-filters" role="group" aria-label="單色連刷濾鏡">
+          <button type="button" class="filter-pill is-active" data-cat="all" aria-pressed="true">全部 <span id="countAll" class="pill-count">0</span></button>
+          <button type="button" class="filter-pill" data-cat="pers_anthro" aria-pressed="false">
+            <span class="swatch sw-pers" aria-hidden="true"></span>Pers./Anthro. <span id="countPers" class="pill-count">0</span>
+          </button>
+          <button type="button" class="filter-pill" data-cat="theme" aria-pressed="false">
+            <span class="swatch sw-theme" aria-hidden="true"></span>Themes <span id="countTheme" class="pill-count">0</span>
+          </button>
+          <button type="button" class="filter-pill" data-cat="motif" aria-pressed="false">
+            <span class="swatch sw-motif" aria-hidden="true"></span>Motifs <span id="countMotif" class="pill-count">0</span>
+          </button>
+          <button type="button" class="filter-pill" data-cat="realism" aria-pressed="false">
+            <span class="swatch sw-realism" aria-hidden="true"></span>Realism <span id="countRealism" class="pill-count">0</span>
+          </button>
+        </div>
+
+        <button type="button" id="vocabToggleBtn" class="btn btn-chip is-active" aria-pressed="true">生字註解: 開</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="sheet" aria-live="polite">
+      <div class="sheet-header">
+        <div class="sheet-title-wrap">
+          <p id="sheetChapterHeader" class="sheet-chapter" hidden></p>
+          <h2 id="sheetTitle" class="sheet-title">Page 37, Chapter 5</h2>
+        </div>
+        <div class="sheet-anchor">
+          <span class="anchor-label">本頁頁尾對齊：</span>
+          <code id="sheetEndAnchor" class="anchor-code">gun-locks clicked.</code>
+        </div>
+      </div>
+
+      <div class="column-guide" aria-hidden="true">
+        <div class="guide-left">Highlights (左欄標註與理由)</div>
+        <div class="guide-center">Novel text (書頁原文)</div>
+        <div class="guide-right">Basic annotations (右欄段落大意)</div>
+      </div>
+
+      <div id="spreadBody" class="spread-body">
+        <aside id="leftHighlightsCol" class="col-highlights" aria-label="左欄 Highlights 標註"></aside>
+        <div id="centerProseCol" class="col-prose"></div>
+        <aside id="rightPlotCol" class="col-plots" aria-label="右欄 Basic Annotations 段落大意"></aside>
+      </div>
+
+      <aside id="vocabFootnote" class="vocab-footnote" aria-label="本頁生字註解" hidden></aside>
+
+      <footer class="sheet-footer">
+        <button type="button" id="footerPrevBtn" class="btn btn-outline">上一頁</button>
+        <span id="footerStats" class="footer-stats"></span>
+        <button type="button" id="footerNextBtn" class="btn btn-outline">下一頁</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Color Remapper Dialog (Classmate Shareable) -->
+  <dialog id="colorsDialog" class="modal" closedby="any" aria-labelledby="colorsDialogTitle">
+    <div class="modal-head">
+      <h2 id="colorsDialogTitle">自訂色碼設定（同學共用切換）</h2>
+      <button type="button" class="btn btn-ghost modal-close" data-close-dialog="colorsDialog" aria-label="關閉視窗">關閉</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-note">預設鎖定你的作業色碼（黃 Pers/Anthro、藍 Themes、綠 Motifs、粉 Realism）。如果同學用不同顏色的螢光筆，可在此更換本地配色，不會影響其他人。</p>
+      <div class="color-grid">
+        <label class="color-row">
+          <span>Pers. / Anthro.</span>
+          <input type="color" id="pickPers" value="#d97706">
+        </label>
+        <label class="color-row">
+          <span>Themes (Courage / Self-pres / Nat / Manliness)</span>
+          <input type="color" id="pickTheme" value="#2563eb">
+        </label>
+        <label class="color-row">
+          <span>Motifs (Youth / Noise / Animal / Bro / Red)</span>
+          <input type="color" id="pickMotif" value="#059669">
+        </label>
+        <label class="color-row">
+          <span>Realism (dialect / psych / gritty / anti-rom.)</span>
+          <input type="color" id="pickRealism" value="#db2777">
+        </label>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button type="button" id="resetColorsBtn" class="btn btn-outline">恢復預設四色</button>
+      <button type="button" class="btn btn-primary" data-close-dialog="colorsDialog">完成</button>
+    </div>
+  </dialog>
+
+  <!-- Rubric & Shorthand Dialog -->
+  <dialog id="rubricDialog" class="modal" closedby="any" aria-labelledby="rubricDialogTitle">
+    <div class="modal-head">
+      <h2 id="rubricDialogTitle">老師批改規則與書寫縮寫表</h2>
+      <button type="button" class="btn btn-ghost modal-close" data-close-dialog="rubricDialog" aria-label="關閉視窗">關閉</button>
+    </div>
+    <div class="modal-body rubric-body">
+      <section>
+        <h3>拿高分必守 4 條鐵則</h3>
+        <ul>
+          <li><strong>左欄寫 Highlights（Label + Why）</strong>：不可只畫顏色不寫理由，每個螢光標記都在左邊欄寫出分類與簡短原因。</li>
+          <li><strong>右欄寫每段 Basic Annotation（Plot）</strong>：不可合併段落，每一段最多 <strong>4 個字</strong>、禁寫完整句與句點。</li>
+          <li><strong>嚴格區分 Pers. / Anthro. / M: Animal</strong>：把士兵比喻成動物（cow, rabbit, chicken, sheep, panther）屬於 <strong>M: Animal</strong>，絕不是 Anthro.！</li>
+          <li><strong>關鍵段加括號 [ ]</strong>：右欄標有 <code>[ ] 必括重點段</code> 的段落記得在書上加方括號。</li>
+        </ul>
+      </section>
+      <section>
+        <h3>標準人物縮寫（Shorthand）</h3>
+        <div class="shorthand-grid">
+          <code>H</code><span>Henry (the youth)</span>
+          <code>J</code><span>Jim Conklin (tall / spectral)</span>
+          <code>W</code><span>Wilson (loud soldier)</span>
+          <code>Tatt</code><span>Tattered soldier</span>
+          <code>Lt / Capt / Col / Gen</code><span>Lieutenant / Captain / Colonel / General</span>
+          <code>Reg / Rebs</code><span>304th Regiment / Enemy</span>
+        </div>
+      </section>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn btn-primary" data-close-dialog="rubricDialog">知道了</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
