@@ -232,11 +232,12 @@
     });
   }
 
-  function buildContinuousParagraph(p) {
+  function buildContinuousParagraph(p, isChapterFirst) {
     const pEl = document.createElement('p');
     pEl.className = 'book-para';
     pEl.id = p.id;
     if (p.isContinuation) pEl.classList.add('is-cont');
+    if (isChapterFirst) pEl.classList.add('is-chapter-first');
     if (p.bracket) pEl.classList.add('is-bracketed');
     if (state.highlightParaId === p.id) pEl.classList.add('is-search-hit');
 
@@ -453,7 +454,8 @@
     let shownMarksCount = 0;
 
     for (const p of pageObj.paragraphs) {
-      proseFrag.appendChild(buildContinuousParagraph(p));
+      const isChapterFirst = Boolean(pageObj.chapterHeader) && p.pIndex === 1;
+      proseFrag.appendChild(buildContinuousParagraph(p, isChapterFirst));
       plotFrag.appendChild(buildRightPlotNote(p));
 
       const visibleMarks = p.marks.filter(isMarkInTier);
