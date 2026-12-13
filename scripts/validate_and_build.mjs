@@ -156,7 +156,7 @@ function main() {
       author: 'Stephen Crane',
       edition: 'Collins Classics',
       chapters: 'Ch. 5–8',
-      pageRange: 'p. 37–61',
+      pageRange: 'p. 37–62',
       totalPages: builtPages.length,
       totalParagraphs: builtPages.reduce((s, p) => s + p.paragraphs.length, 0),
       totalMarks,

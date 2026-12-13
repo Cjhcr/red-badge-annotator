@@ -29,11 +29,12 @@ const ANCHORS = [
   { page: 55, chapter: 7, anchor: 'He was pursued', displayEnd: 'He was pursued' },
   { page: 56, chapter: 7, anchor: 'guarding edifice.', displayEnd: 'guarding edifice.' },
 
-  { page: 57, chapter: 8, anchor: 'His eyes', displayEnd: 'His eyes' },
-  { page: 58, chapter: 8, anchor: 'and quavering voice:', displayEnd: 'and quavering voice:' },
-  { page: 59, chapter: 8, anchor: 'The melancholy march', displayEnd: 'The melancholy march' },
-  { page: 60, chapter: 8, anchor: 'got square at it.', displayEnd: 'got square at it.' },
-  { page: 61, chapter: 8, anchor: 'him in astonishment.', displayEnd: 'him in astonishment.' },
+  { page: 57, chapter: 8, anchor: 'hearing the foreign', displayEnd: 'hearing the foreign' },
+  { page: 58, chapter: 8, anchor: 'for a moment. His eyes', displayEnd: 'for a moment. His eyes' },
+  { page: 59, chapter: 8, anchor: 'and quavering voice:', displayEnd: 'and quavering voice:' },
+  { page: 60, chapter: 8, anchor: 'The melancholy march', displayEnd: 'The melancholy march' },
+  { page: 61, chapter: 8, anchor: 'got square at it.', displayEnd: 'got square at it.' },
+  { page: 62, chapter: 8, anchor: 'him in astonishment.', displayEnd: 'him in astonishment.' },
 ];
 
 function anchorToRegex(anchor) {
@@ -129,7 +130,7 @@ async function main() {
 
   const totalParas = pages.reduce((sum, p) => sum + p.paragraphs.length, 0);
   console.log(`Extracted ${pages.length} pages (p.${pages[0].page}–p.${pages[pages.length - 1].page}), ${totalParas} paragraph blocks.`);
-  console.log(`Remaining tail chars after p.61: ${tail.length} ("${tail}")`);
+  console.log(`Remaining tail chars after p.${pages[pages.length - 1].page}: ${tail.length} ("${tail}")`);
   for (const p of pages) {
     const first = p.paragraphs[0]?.text.slice(0, 35) || '';
     const last = p.paragraphs[p.paragraphs.length - 1]?.text.slice(-35) || '';

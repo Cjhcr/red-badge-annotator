@@ -616,7 +616,7 @@
     showToast('已恢復預設四色');
   });
 
-  // Search across all 25 pages
+  // Search across all 26 pages
   searchInput.addEventListener('input', () => {
     const q = searchInput.value.trim().toLowerCase();
     if (q.length < 2) {
