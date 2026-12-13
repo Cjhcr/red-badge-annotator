@@ -588,7 +588,7 @@ input:focus-visible,
 
 .column-guide {
   display: grid;
-  grid-template-columns: minmax(250px, 380px) minmax(0, 30rem) minmax(200px, 250px);
+  grid-template-columns: minmax(250px, 380px) minmax(0, 31.5rem) minmax(200px, 250px);
   justify-content: center;
   gap: 0;
   border-block-end: var(--rule-hair) solid var(--color-rule-2);
@@ -619,7 +619,7 @@ input:focus-visible,
 /* 3-Column Book Spread: Left Highlights | Center Continuous Prose | Right Basic Annotations */
 .spread-body {
   display: grid;
-  grid-template-columns: minmax(250px, 380px) minmax(0, 30rem) minmax(200px, 250px);
+  grid-template-columns: minmax(250px, 380px) minmax(0, 31.5rem) minmax(200px, 250px);
   justify-content: center;
   gap: 0;
   align-items: start;
@@ -642,7 +642,7 @@ input:focus-visible,
 
 .col-prose {
   min-inline-size: 0;
-  max-inline-size: 30rem;
+  max-inline-size: 31.5rem;
   inline-size: 100%;
   justify-self: center;
   padding-inline: var(--space-md);
