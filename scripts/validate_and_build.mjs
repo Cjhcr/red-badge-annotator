@@ -183,9 +183,9 @@ function main() {
     let html = fs.readFileSync(indexHtmlPath, 'utf8');
     const css = fs.readFileSync(stylesPath, 'utf8');
     const js = fs.readFileSync(appPath, 'utf8');
-    html = html.replace('<link rel="stylesheet" href="styles.css">', () => `<style>\n${css}\n</style>`);
-    html = html.replace('<script src="data/bundle.js"></script>', () => `<script>\n${bundleJs}\n</script>`);
-    html = html.replace('<script src="app.js"></script>', () => `<script>\n${js}\n</script>`);
+    html = html.replace(/<link rel="stylesheet" href="styles\.css(?:\?[^"]*)?">/, () => `<style>\n${css}\n</style>`);
+    html = html.replace(/<script src="data\/bundle\.js(?:\?[^"]*)?"><\/script>/, () => `<script>\n${bundleJs}\n</script>`);
+    html = html.replace(/<script src="app\.js(?:\?[^"]*)?"><\/script>/, () => `<script>\n${js}\n</script>`);
     fs.writeFileSync(path.join(ROOT, 'red-badge-ch5-8-share.html'), html, 'utf8');
     console.log(`Built standalone shareable file: red-badge-ch5-8-share.html`);
   }
