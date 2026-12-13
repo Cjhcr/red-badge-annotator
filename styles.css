@@ -534,7 +534,7 @@ input:focus-visible,
   border-block-start: var(--rule-heavy) solid var(--color-ink);
   border-inline: var(--rule-hair) solid var(--color-rule);
   border-block-end: var(--rule-hair) solid var(--color-rule);
-  padding: var(--space-lg) var(--space-xl);
+  padding: var(--space-lg) clamp(1rem, 2.2vw, 2rem);
 }
 
 .sheet-header {
@@ -588,7 +588,7 @@ input:focus-visible,
 
 .column-guide {
   display: grid;
-  grid-template-columns: minmax(250px, 380px) minmax(0, 32.5rem) minmax(200px, 250px);
+  grid-template-columns: minmax(190px, 360px) 32.5rem minmax(160px, 230px);
   justify-content: center;
   gap: 0;
   border-block-end: var(--rule-hair) solid var(--color-rule-2);
@@ -619,7 +619,7 @@ input:focus-visible,
 /* 3-Column Book Spread: Left Highlights | Center Continuous Prose | Right Basic Annotations */
 .spread-body {
   display: grid;
-  grid-template-columns: minmax(250px, 380px) minmax(0, 32.5rem) minmax(200px, 250px);
+  grid-template-columns: minmax(190px, 360px) 32.5rem minmax(160px, 230px);
   justify-content: center;
   gap: 0;
   align-items: start;
@@ -641,9 +641,9 @@ input:focus-visible,
 }
 
 .col-prose {
-  min-inline-size: 0;
+  min-inline-size: 32.5rem;
   max-inline-size: 32.5rem;
-  inline-size: 100%;
+  inline-size: 32.5rem;
   justify-self: center;
   padding-inline: var(--space-md);
   border-inline: var(--rule-hair) solid var(--color-rule);
@@ -1044,6 +1044,8 @@ input:focus-visible,
     order: 1;
     border-inline: none;
     padding-inline: 0;
+    min-inline-size: 0;
+    inline-size: 100%;
     max-inline-size: 100%;
   }
 
