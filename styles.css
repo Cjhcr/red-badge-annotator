@@ -873,6 +873,60 @@ input:focus-visible,
   font-style: italic;
 }
 
+/* Chapter End Summary (Arrows & Symbols) */
+.chapter-summary {
+  margin-block: var(--space-sm) var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-paper-2);
+  border: var(--rule-hair) solid var(--color-rule-2);
+  border-inline-start: 3px solid var(--color-accent);
+  cursor: pointer;
+  transition: border-color var(--dur-short) var(--ease-out);
+}
+
+.chapter-summary:hover {
+  border-color: var(--color-ink);
+  border-inline-start-color: var(--color-accent);
+}
+
+.chapter-summary-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-block-end: var(--space-2xs);
+}
+
+.chapter-summary-title {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.chapter-summary-hint {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  color: var(--color-muted);
+}
+
+.chapter-summary-chain {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.chapter-summary-focus {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--color-ink-2);
+  line-height: 1.45;
+}
+
 /* Vocab Footnote Glossary */
 .vocab-footnote {
   padding-block: var(--space-sm);

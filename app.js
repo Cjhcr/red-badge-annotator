@@ -7,6 +7,29 @@
     return;
   }
 
+  const CHAPTER_SUMMARIES = {
+    43: {
+      chapter: 5,
+      chain: 'Wait → 1st attack → H fights blindly (part of reg.) → Rebels retreat → Nature = calm ≠ war chaos',
+      focus: 'T: Courage (instinct ≠ glory) | T: Nat (indifferent sky/sun)',
+    },
+    51: {
+      chapter: 6,
+      chain: 'Relief → 2nd wave ("red dragon") → Panic → H flees (self-pres.) → Reg. WINS w/o H → H = bitter',
+      focus: 'T: Self-pres > Courage | Irony: victory ↑ H\'s guilt',
+    },
+    56: {
+      chapter: 7,
+      chain: 'H flees → woods → Squirrel runs (= justifies self) → "Chapel" trees → Corpse + ants → Flees in terror',
+      focus: 'T: Nat ≠ sympathetic (brutal/indifferent) | Realism: anti-rom.',
+    },
+    62: {
+      chapter: 8,
+      chain: 'Battle roar → H drawn back ("war machine") → Joins wounded stream → Meets tattered soldier → Shamed (no wound)',
+      focus: 'M: Red (blood + envy of wounds) | Realism: gritty agony',
+    },
+  };
+
   const DEFAULT_COLORS = {
     pers_anthro: '#d97706',
     theme: '#2563eb',
@@ -63,6 +86,7 @@
   const leftHighlightsCol = document.getElementById('leftHighlightsCol');
   const centerProseCol = document.getElementById('centerProseCol');
   const rightPlotCol = document.getElementById('rightPlotCol');
+  const chapterSummaryEl = document.getElementById('chapterSummary');
   const vocabFootnote = document.getElementById('vocabFootnote');
 
   const sheetChapterHeader = document.getElementById('sheetChapterHeader');
@@ -478,6 +502,38 @@
     centerProseCol.replaceChildren(proseFrag);
     leftHighlightsCol.replaceChildren(hlFrag);
     rightPlotCol.replaceChildren(plotFrag);
+
+    const chapSum = CHAPTER_SUMMARIES[pageObj.page];
+    if (chapSum) {
+      const head = document.createElement('div');
+      head.className = 'chapter-summary-head';
+
+      const title = document.createElement('span');
+      title.className = 'chapter-summary-title';
+      title.textContent = `Ch. ${chapSum.chapter} Summary (抄在頁底)`;
+
+      const hint = document.createElement('span');
+      hint.className = 'chapter-summary-hint';
+      hint.textContent = '點擊複製';
+
+      head.append(title, hint);
+
+      const chain = document.createElement('p');
+      chain.className = 'chapter-summary-chain';
+      chain.textContent = chapSum.chain;
+
+      const focus = document.createElement('p');
+      focus.className = 'chapter-summary-focus';
+      focus.textContent = chapSum.focus;
+
+      chapterSummaryEl.replaceChildren(head, chain, focus);
+      chapterSummaryEl.onclick = () => copyText(`${chapSum.chain}\n${chapSum.focus}`, `Ch. ${chapSum.chapter} Summary`);
+      chapterSummaryEl.hidden = false;
+    } else {
+      chapterSummaryEl.replaceChildren();
+      chapterSummaryEl.onclick = null;
+      chapterSummaryEl.hidden = true;
+    }
 
     if (state.showVocab && pageVocab.length > 0) {
       const vFrag = document.createDocumentFragment();
