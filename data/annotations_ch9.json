@@ -12,7 +12,7 @@
       {
         "quote": "fell back in the procession until the tattered soldier was not in sight",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "H flees shame of questioning",
         "tier": "detail"
       }
@@ -35,21 +35,21 @@
       {
         "quote": "The mob of men was bleeding.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "stark image of mass wounds",
         "tier": "detail"
       },
       {
         "quote": "letters of guilt he felt burned into his brow",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "internal shame feels publicly visible",
         "tier": "core"
       },
       {
         "quote": "continually casting sidelong glances",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "paranoid fear of exposure",
         "tier": "detail"
       }
@@ -72,7 +72,7 @@
       {
         "quote": "conceived persons with torn bodies to be peculiarly happy",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "ironic envy of physical mutilation",
         "tier": "core"
       },
@@ -113,14 +113,14 @@
       {
         "quote": "The spectral soldier was at his side like a stalking reproach.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "dying man embodies H's guilt",
         "tier": "core"
       },
       {
         "quote": "taking infinite care not to arouse the passion of his wounds",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "visceral physical fragility of dying",
         "tier": "detail"
       },
@@ -141,7 +141,7 @@
       {
         "quote": "like one who goes to choose a grave",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "foreshadows bleak, solitary death",
         "tier": "core"
       }
@@ -171,7 +171,7 @@
       {
         "quote": "slowly turned his waxlike features toward him",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "corpse-like pallor of dying friend",
         "tier": "core"
       }
@@ -185,7 +185,7 @@
       {
         "quote": "“Gawd! Jim Conklin!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "colloquial exclamation shows raw shock",
         "tier": "detail"
       }
@@ -204,7 +204,7 @@
       {
         "quote": "made a little commonplace smile. “Hello, Henry,” he said.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "understated greeting undercuts melodrama",
         "tier": "core"
       }
@@ -248,7 +248,7 @@
       {
         "quote": "“I thought mebbe yeh got keeled over. There been thunder t’ pay t’-day. I was worryin’ about it a good deal.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "plain speech shows loyal concern",
         "tier": "detail"
       }
@@ -290,14 +290,14 @@
       {
         "quote": "“An’, Lord, what a circus! An’, b’jiminey, I got shot—I got shot. Yes, b’jiminey, I got shot.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "folksy vernacular contrasts mortal wound",
         "tier": "core"
       },
       {
         "quote": "as if he did not know how it came about",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "war injury feels random, unheroic",
         "tier": "detail"
       }
@@ -311,7 +311,7 @@
       {
         "quote": "dragging their own tragedies toward the rear",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "suffering is private and exhausting",
         "tier": "detail"
       }
@@ -330,7 +330,7 @@
       {
         "quote": "His face turned to a semblance of gray paste.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "bloodless pallor signals imminent death",
         "tier": "core"
       }
@@ -363,7 +363,7 @@
       {
         "quote": "“I’ll take care of yeh, Jim! I’ll take care of yeh! I swear t’ Gawd I will!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "frantic vow shows desperate loyalty",
         "tier": "detail"
       }
@@ -382,7 +382,7 @@
       {
         "quote": "“Sure—will yeh, Henry?” the tall soldier beseeched.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "stoic veteran reduced to pleading",
         "tier": "detail"
       }
@@ -396,7 +396,7 @@
       {
         "quote": "could not speak accurately because of the gulpings in his throat",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "physical detail of raw grief",
         "tier": "detail"
       }
@@ -422,7 +422,7 @@
       {
         "quote": "“I was allus a good friend t’ yeh, wa’n’t I, Henry? I’ve allus been a pretty good feller, ain’t I?",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "humble dialect intensifies pathetic plea",
         "tier": "core"
       }
@@ -441,7 +441,7 @@
       {
         "quote": "paused in piteous anxiety to await his friend’s reply",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "fragile need for reassurance",
         "tier": "detail"
       }
@@ -464,7 +464,7 @@
       {
         "quote": "reached an anguish where the sobs scorched him",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "grief renders H physically mute",
         "tier": "detail"
       }
@@ -487,7 +487,7 @@
       {
         "quote": "He became again the grim, stalking specter of a soldier.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "death detaches J from comrades",
         "tier": "core"
       },
@@ -541,7 +541,7 @@
       {
         "quote": "“Ye’d better take ’im outa th’ road, pardner. There’s a batt’ry comin’ helitywhoop down th’ road an’ he’ll git runned over.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "urgent vernacular highlights real danger",
         "tier": "core"
       }
@@ -555,7 +555,7 @@
       {
         "quote": "Where th’ blazes does hi git his stren’th from?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "colloquial awe at dying endurance",
         "tier": "detail"
       }
@@ -599,7 +599,7 @@
       {
         "quote": "“Oh! Inteh th’ fields? Oh!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "fading awareness in simple speech",
         "tier": "detail"
       }
@@ -632,7 +632,7 @@
       {
         "quote": "lashing riders and jouncing guns of the battery",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "chaotic, indifferent war machinery",
         "tier": "detail"
       },
@@ -653,7 +653,7 @@
       {
         "quote": "“Gawd! He’s runnin’!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "raw shock at dying sprint",
         "tier": "detail"
       }
@@ -761,7 +761,7 @@
       {
         "quote": "“Leave me be, can’t yeh? Leave me be for a minnit.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "plain plea for dignity in death",
         "tier": "core"
       }
@@ -802,7 +802,7 @@
       {
         "quote": "a devotee of a mad religion, blood-sucking, muscle-wrenching, bone-crushing",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "war framed as grotesque blood cult",
         "tier": "core"
       }
@@ -875,7 +875,7 @@
       {
         "quote": "This spectacle of gradual strangulation made the youth writhe",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "unflinching agony shatters battle illusions",
         "tier": "core"
       }
@@ -903,7 +903,7 @@
       {
         "quote": "“Leave me be—don’t tech me—leave me be—”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "dying demand for solitary endurance",
         "tier": "detail"
       }
@@ -936,7 +936,7 @@
       {
         "quote": "shaken by a prolonged ague",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "clinical symptom of fatal shock",
         "tier": "detail"
       },
@@ -973,7 +973,7 @@
       {
         "quote": "dance a sort of hideous hornpipe",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "grotesque spasms mock heroic death",
         "tier": "core"
       }
@@ -1017,7 +1017,7 @@
       {
         "quote": "The body seemed to bounce a little way from the earth.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "jarring physics of dead weight",
         "tier": "core"
       }
@@ -1036,7 +1036,7 @@
       {
         "quote": "His face had been twisted into an expression of every agony he had imagined for his friend.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "empathy etches J's pain on H",
         "tier": "detail"
       }
@@ -1055,7 +1055,7 @@
       {
         "quote": "gazed upon the pastelike face. The mouth was open and the teeth showed in a laugh.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "macabre death grin mocks sentimentality",
         "tier": "core"
       }
@@ -1092,7 +1092,7 @@
       {
         "quote": "turned, with sudden, livid rage, toward the battlefield. He shook his fist.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "grief erupts into impotent fury",
         "tier": "core"
       }

@@ -21,27 +21,27 @@
     56: {
       chapter: 7,
       chain: 'H flees → woods → Squirrel runs (= justifies self) → "Chapel" trees → Corpse + ants → Flees in terror',
-      focus: 'T: Nat ≠ sympathetic (brutal/indifferent) | Realism: anti-rom.',
+      focus: 'T: Nat ≠ sympathetic (indifferent/dangerous) | Realism: deflating',
     },
     62: {
       chapter: 8,
       chain: 'Battle roar → H drawn back ("war machine") → Joins wounded stream → Meets tattered soldier → Shamed (no wound)',
-      focus: 'M: Red (blood + envy of wounds) | Realism: gritty agony',
+      focus: 'M: Red (blood + envy of wounds) | Realism: detail (verisimilitude)',
     },
     68: {
       chapter: 9,
       chain: 'H envies "red badge" → Finds dying Jim → Spectral march + fears wheels → Grotesque death dance → Sun = "wafer"',
-      focus: 'M: Red (badge / wafer sun) | T: Nat (indifferent sky) | Realism: anti-rom. death',
+      focus: 'M: Red (badge / wafer sun) | T: Nat (indifferent sky) | Realism: deflating',
     },
     73: {
       chapter: 10,
       chain: 'TM rambles ("Nary die") → Probes H\'s wound → H snaps + abandons delirious TM in field → Guilt ↑ ("crime" exposed)',
-      focus: 'T: Self-pres > Empathy | Realism: psych (shame/paranoia) + dialect',
+      focus: 'T: Self-pres > Empathy | Realism: complex char./guilt + vernacular',
     },
     80: {
       chapter: 11,
       chain: 'Column marches ("serpent") → H daydreams heroism ≠ hunger/no rifle → Wishes Union LOSES → Fears ridicule ("slang phrase")',
-      focus: 'Realism: psych (ego/rationalization) | T: Manliness (fragile image)',
+      focus: 'Realism: complex char./guilt (ego/rationalization) | T: Manliness',
     },
     87: {
       chapter: 12,

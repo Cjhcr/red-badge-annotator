@@ -19,7 +19,7 @@
       {
         "quote": "The woods filtered men and the fields became dotted.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "detached visual of scattered retreating troops",
         "tier": "detail"
       }
@@ -53,7 +53,7 @@
       {
         "quote": "Fear was sweeping it all along.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "contagious panic drives the retreat",
         "tier": "detail"
       },
@@ -90,7 +90,7 @@
       {
         "quote": "The youth felt comforted in a measure by this sight. They were all retreating.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "H rationalizes desertion via others' retreat",
         "tier": "core"
       },
@@ -160,7 +160,7 @@
       {
         "quote": "butted mules with their musket stocks",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "brutal physical friction behind the lines",
         "tier": "detail"
       },
@@ -230,14 +230,14 @@
       {
         "quote": "black weight of his woe returned to him",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "shame instantly replaces H's brief comfort",
         "tier": "core"
       },
       {
         "quote": "weapons of flame and banners of sunlight",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "H romanticizes soldiers into mythic beings",
         "tier": "core"
       },
@@ -263,7 +263,7 @@
       {
         "quote": "It—whatever it was—was responsible for him, he said. There lay the fault.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "H externalizes guilt onto vague fate",
         "tier": "core"
       }
@@ -326,7 +326,7 @@
       {
         "quote": "a blue desperate figure",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "launches H's theatrical war fantasy",
         "tier": "core"
       }
@@ -349,7 +349,7 @@
       {
         "quote": "leading lurid charges with one knee forward and a broken blade high",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "melodramatic heroic pose mocks war romance",
         "tier": "core"
       },
@@ -400,7 +400,7 @@
       {
         "quote": "For a few moments he was sublime.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "ironic narrator undercuts H's fleeting grandeur",
         "tier": "core"
       }
@@ -427,7 +427,7 @@
       {
         "quote": "seize and throttle the dark, leering witch of calamity",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "storybook imagery shows H's delusional heroism",
         "tier": "core"
       }
@@ -441,7 +441,7 @@
       {
         "quote": "He hesitated, balancing awkwardly on one foot.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "clumsy posture punctures H's sublime fantasy",
         "tier": "core"
       }
@@ -460,14 +460,14 @@
       {
         "quote": "He had no rifle; he could not fight with his hands",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "mundane reality deflates heroic impulse",
         "tier": "core"
       },
       {
         "quote": "rifles could be had for the picking. They were extraordinarily profuse.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "casual note of battlefield carnage debris",
         "tier": "detail"
       }
@@ -481,7 +481,7 @@
       {
         "quote": "it would be a miracle if he found his regiment. Well, he could fight with any regiment.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "internal back-and-forth stalls real action",
         "tier": "detail"
       }
@@ -495,7 +495,7 @@
       {
         "quote": "stepped as if he expected to tread upon some explosive thing",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "hesitant gait mirrors paralyzing inner conflict",
         "tier": "detail"
       }
@@ -540,7 +540,7 @@
       {
         "quote": "felt the scrutiny of his companions as he painfully labored through some lies",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "preemptive shame about fabricating an excuse",
         "tier": "core"
       }
@@ -578,7 +578,7 @@
       {
         "quote": "He was not cast down by this defeat of his plan",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "secretly relieved to abandon returning",
         "tier": "detail"
       }
@@ -604,7 +604,7 @@
       {
         "quote": "impossible for him to see himself in a heroic light. He tumbled headlong.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "bodily misery crashes H's lofty idealism",
         "tier": "core"
       }
@@ -623,14 +623,14 @@
       {
         "quote": "Each bone of his body had an ache in it",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "unflinching physical toll of marching/fleeing",
         "tier": "core"
       },
       {
         "quote": "His feet were like two sores.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "raw sensory detail grounds war reality",
         "tier": "core"
       },
@@ -671,7 +671,7 @@
       {
         "quote": "his capacity for self-hate was multiplied",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "physical weakness deepens H's self-loathing",
         "tier": "core"
       },
@@ -685,7 +685,7 @@
       {
         "quote": "Those pictures of glory were piteous things.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "H briefly sees through romantic delusions",
         "tier": "core"
       }
@@ -730,7 +730,7 @@
       {
         "quote": "in a half-apologetic manner to his conscience",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "mental gymnastics excuse traitorous wish",
         "tier": "core"
       }
@@ -760,7 +760,7 @@
       {
         "quote": "if he himself could believe in his virtuous perfection, he conceived that there would be small trouble in convincing all others",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "exposes H's desperate self-deception logic",
         "tier": "core"
       },
@@ -801,7 +801,7 @@
       {
         "quote": "He of course felt no compunctions for proposing a general as a sacrifice.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "dry irony highlights H's selfish rationalization",
         "tier": "core"
       },
@@ -827,7 +827,7 @@
       {
         "quote": "he had fled early because of his superior powers of perception",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "absurd mental twist turns cowardice into wisdom",
         "tier": "core"
       },
@@ -878,7 +878,7 @@
       {
         "quote": "making it, through his actions, apparent to all men",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "fears inner shame will betray itself",
         "tier": "detail"
       }
@@ -927,14 +927,14 @@
       {
         "quote": "He denounced himself as a villain. He said that he was the most unutterably selfish man in existence.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "conscience swings violently to self-condemnation",
         "tier": "core"
       },
       {
         "quote": "dripping corpses on an imagined field, he said that he was their murderer",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "gruesome guilt image punctures abstract excuses",
         "tier": "core"
       }
@@ -957,14 +957,14 @@
       {
         "quote": "He believed that he envied a corpse.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "extreme shame makes death seem preferable",
         "tier": "core"
       },
       {
         "quote": "killed by lucky chances, he said, before they had had opportunities to flee",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "questions whether war heroes earned glory",
         "tier": "core"
       },
@@ -994,7 +994,7 @@
       {
         "quote": "mighty blue machine was certain; that it would make victories as a contrivance turns out buttons",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "industrial metaphor strips war of romance",
         "tier": "core"
       },
@@ -1058,7 +1058,7 @@
       {
         "quote": "experimented with many schemes, but threw them aside one by one as flimsy",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "paranoia destroys every alibi H invents",
         "tier": "core"
       }
@@ -1077,7 +1077,7 @@
       {
         "quote": "some arrow of scorn might lay him mentally low",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "social shame wounds deeper than bullets",
         "tier": "detail"
       }
@@ -1096,7 +1096,7 @@
       {
         "quote": "“Where’s Henry Fleming? He run, didn’t ’e? Oh, my!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "vernacular speech sharpens imagined humiliation",
         "tier": "core"
       },
@@ -1122,7 +1122,7 @@
       {
         "quote": "insolent and lingeringly cruel stares",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "agonizing paranoia of permanent public disgrace",
         "tier": "core"
       },

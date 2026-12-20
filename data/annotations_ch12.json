@@ -71,7 +71,7 @@
       {
         "quote": "threw aside his mental pamphlets on the philosophy of the retreated",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "crisis shatters H’s self-serving rationalizations",
         "tier": "core"
       }
@@ -123,7 +123,7 @@
       {
         "quote": "impulse to make a rallying speech, to sing a battle hymn",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "romantic heroism undercut by reality",
         "tier": "core"
       }
@@ -137,7 +137,7 @@
       {
         "quote": "“Why—why—what—what’s th’ matter?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "stammering vernacular punctures heroic impulse",
         "tier": "core"
       }
@@ -193,7 +193,7 @@
       {
         "quote": "“Say, where de plank road? Where de plank road!”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "authentic panicked speech in rout",
         "tier": "detail"
       },
@@ -226,7 +226,7 @@
       {
         "quote": "thousand wild questions, but no one made answers",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "war shown as senseless confusion",
         "tier": "core"
       }
@@ -290,7 +290,7 @@
       {
         "quote": "face was livid and his eyes were rolling uncontrolled",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "visceral physical portrait of terror",
         "tier": "core"
       }
@@ -341,7 +341,7 @@
       {
         "quote": "“Well, then!” bawled the man in a lurid rage.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "fear instantly mutates into brutal violence",
         "tier": "detail"
       }
@@ -355,7 +355,7 @@
       {
         "quote": "and fiercely swung his rifle. It crushed upon the youth’s head.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "ironic fake red badge from coward",
         "tier": "core"
       },
@@ -381,7 +381,7 @@
       {
         "quote": "fingers had turned to paste",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "visceral image of sudden limpness",
         "tier": "detail"
       },
@@ -407,7 +407,7 @@
       {
         "quote": "legs seemed to die. He sank writhing to the ground.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "unflinching physical collapse from concussion",
         "tier": "detail"
       }
@@ -445,7 +445,7 @@
       {
         "quote": "face was of a clammy pallor. Deep groans were wrenched from him.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "raw bodily agony without romantic dignity",
         "tier": "detail"
       }
@@ -494,7 +494,7 @@
       {
         "quote": "He went tall soldier fashion.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "echoes Jim Conklin’s dying walk",
         "tier": "core"
       },
@@ -520,7 +520,7 @@
       {
         "quote": "scratching pain of the contact made him draw a long breath through his clinched teeth",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "sharp sensory detail of head wound",
         "tier": "detail"
       },
@@ -553,7 +553,7 @@
       {
         "quote": "scurrying horses were lashed toward the front",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "chaotic urgency of battle logistics",
         "tier": "detail"
       }
@@ -595,7 +595,7 @@
       {
         "quote": "officers of the scattered infantry were cursing and railing like fishwives",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "commanders sound petty, not noble",
         "tier": "core"
       },
@@ -719,7 +719,7 @@
       {
         "quote": "choked with the bodies of horses and splintered parts of war machines",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "stark debris of retreat’s aftermath",
         "tier": "core"
       }
@@ -738,7 +738,7 @@
       {
         "quote": "held his head very still and took many precautions against stumbling",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "anxious hyper-focus on bodily injury",
         "tier": "detail"
       }
@@ -752,7 +752,7 @@
       {
         "quote": "face was pinched and drawn in anticipation of the pain",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "fear of pain dominates H’s mind",
         "tier": "detail"
       }
@@ -771,14 +771,14 @@
       {
         "quote": "cool, liquid feeling about it and he imagined blood moving slowly down under his hair",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "tactile sensation of oozing blood",
         "tier": "core"
       },
       {
         "quote": "head seemed swollen to a size that made him think his neck to be inadequate",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "concussion distorts H’s body perception",
         "tier": "detail"
       }
@@ -815,7 +815,7 @@
       {
         "quote": "imagined terrible fingers that clutched into his brain",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "feverish dread invents internal horror",
         "tier": "core"
       }
@@ -871,7 +871,7 @@
       {
         "quote": "head hung forward and his shoulders were stooped as if he were bearing a great bundle",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "exhaustion weighs down H physically",
         "tier": "detail"
       }
@@ -904,7 +904,7 @@
       {
         "quote": "“Yeh seem t’ be in a pretty bad way, boy?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "warm vernacular introduces cheery soldier",
         "tier": "core"
       }
@@ -923,7 +923,7 @@
       {
         "quote": "assented with thick tongue. “Uh!”",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "dazed grunt shows severe exhaustion",
         "tier": "detail"
       }
@@ -937,14 +937,14 @@
       {
         "quote": "“I’m goin’ your way. Th’ hull gang is goin’ your way. An’ I guess I kin give yeh a lift.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "folksy camaraderie steadies lost H",
         "tier": "detail"
       },
       {
         "quote": "began to walk like a drunken man and his friend",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "homely simile deflates war tragedy",
         "tier": "detail"
       }
@@ -970,14 +970,14 @@
       {
         "quote": "There was shootin’ here an’ shootin’ there, an’ hollerin’ here an’ hollerin’ there, in th’ damn’ darkness, until I couldn’t tell t’ save m’ soul which side I was on.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "vernacular captures chaotic fog of war",
         "tier": "core"
       },
       {
         "quote": "He won’t be talkin’ so big about his reputation an’ all when they go t’ sawin’ off his leg.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "amputation mocks officer’s pride and glory",
         "tier": "core"
       }
@@ -991,14 +991,14 @@
       {
         "quote": "‘Ah, go t’ hell an’ find th’ road t’ th’ river!’ An’ jest then a shot slapped him bang on th’ side th’ head.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "blunt, unheroic last words before death",
         "tier": "core"
       },
       {
         "quote": "Them was his last words.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "matter-of-fact speech normalizes sudden death",
         "tier": "detail"
       }
@@ -1045,7 +1045,7 @@
       {
         "quote": "“Ah, there yeh are! See that fire?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "cheerful voice delivers H safely",
         "tier": "detail"
       }
@@ -1073,7 +1073,7 @@
       {
         "quote": "“Well, there’s where your reg’ment is. An’ now, good-by, ol’ boy, good luck t’ yeh.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "warm parting restores H to regiment",
         "tier": "detail"
       }
@@ -1103,7 +1103,7 @@
       {
         "quote": "it suddenly occurred to the youth that he had not once seen his face.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "mysterious faceless guide feels almost mythic",
         "tier": "core"
       }

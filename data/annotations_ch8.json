@@ -99,7 +99,7 @@
       {
         "quote": "ironical thing for him to be running thus toward",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "curiosity pulls deserter back",
         "tier": "core"
       }
@@ -186,7 +186,7 @@
       {
         "quote": "meek and immaterial title",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "history forgets little skirmishes",
         "tier": "core"
       }
@@ -301,7 +301,7 @@
       {
         "quote": "see it produce corpses",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "cold mechanized death",
         "tier": "core"
       }
@@ -315,7 +315,7 @@
       {
         "quote": "newspaper, folded up, lay in the dirt",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "mundane trash among dead",
         "tier": "detail"
       },
@@ -341,14 +341,14 @@
       {
         "quote": "owned by the dead men",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "guilty fear among fallen",
         "tier": "core"
       },
       {
         "quote": "swollen forms",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "bloated ugly corpses",
         "tier": "detail"
       }
@@ -428,14 +428,14 @@
       {
         "quote": "commanding general’s mismanagement",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "bitter blame not glory",
         "tier": "detail"
       },
       {
         "quote": "unholy mixture of merriment and agony",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "grotesque shock behavior",
         "tier": "core"
       },
@@ -456,7 +456,7 @@
       {
         "quote": "“Sing a song ’a vic’try, A pocketful ’a bullets, Five an’ twenty dead men Baked in a—pie.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "gallows humor war rhyme",
         "tier": "core"
       }
@@ -470,7 +470,7 @@
       {
         "quote": "limped and staggered",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "broken march of wounded",
         "tier": "core"
       }
@@ -489,7 +489,7 @@
       {
         "quote": "gray seal of death",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "corpse-like pallor while walking",
         "tier": "core"
       },
@@ -522,7 +522,7 @@
       {
         "quote": "full of anger at their wounds",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "resentful pain not noble",
         "tier": "core"
       }
@@ -541,14 +541,14 @@
       {
         "quote": "“Don’t joggle so, Johnson, yeh fool,”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "grumpy unheroic officer",
         "tier": "core"
       },
       {
         "quote": "put me down an’ let some one else do it.”",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "petty bickering while hurt",
         "tier": "detail"
       }
@@ -569,7 +569,7 @@
       {
         "quote": "“Say, make way there, can’t yeh? Make way, dickens take it all.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "crude bossy slang",
         "tier": "core"
       }
@@ -588,7 +588,7 @@
       {
         "quote": "told him to be damned",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "rank breaks down in pain",
         "tier": "core"
       }
@@ -602,7 +602,7 @@
       {
         "quote": "knocked heavily against the spectral soldier",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "casual cruelty in crowd",
         "tier": "core"
       }
@@ -684,7 +684,7 @@
       {
         "quote": "listener in a country store",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "humble rural folk image",
         "tier": "detail"
       }
@@ -703,7 +703,7 @@
       {
         "quote": "“Be keerful, honey, you’ll be a-ketchin’ flies,”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "sarcastic soldier teasing",
         "tier": "core"
       }
@@ -755,7 +755,7 @@
       {
         "quote": "dangle like a broken bough",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "vivid shattered arm image",
         "tier": "detail"
       }
@@ -769,7 +769,7 @@
       {
         "quote": "“Was pretty good fight, wa’n’t it?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "gentle rustic speech",
         "tier": "core"
       },
@@ -844,7 +844,7 @@
       {
         "quote": "“Dern me if I ever see fellers fight so",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "earnest country dialect",
         "tier": "core"
       },
@@ -865,7 +865,7 @@
       {
         "quote": "Th’ boys ain’t had no fair chanct up t’ now",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "authentic vernacular pride",
         "tier": "core"
       },
@@ -907,7 +907,7 @@
       {
         "quote": "‘Your fellers ’ll all run like hell",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "stings H's guilty conscience",
         "tier": "core"
       },
@@ -947,7 +947,7 @@
       {
         "quote": "“Where yeh hit, ol’ boy?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "innocent question exposes H",
         "tier": "core"
       },
@@ -968,7 +968,7 @@
       {
         "quote": "instant panic",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "guilt exposed immediately",
         "tier": "core"
       }

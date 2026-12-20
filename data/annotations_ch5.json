@@ -3,13 +3,40 @@
     "plot": "H recalls home circus",
     "bracket": false,
     "vocab": [
-      { "word": "feign", "def": "pretend falsely" }
+      {
+        "word": "feign",
+        "def": "pretend falsely"
+      }
     ],
     "marks": [
-      { "quote": "thrillful boy", "category": "motif", "sublabel": "M: Youth/Mat", "why": "childlike excitement", "tier": "core" },
-      { "quote": "sober houses", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'sober' on houses", "tier": "detail" },
-      { "quote": "cracker box", "category": "realism", "sublabel": "Realism: gritty", "why": "ordinary rural detail", "tier": "detail" },
-      { "quote": "thousand details of color", "category": "realism", "sublabel": "Realism: psych", "why": "vivid memory under stress", "tier": "core" }
+      {
+        "quote": "thrillful boy",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "childlike excitement",
+        "tier": "core"
+      },
+      {
+        "quote": "sober houses",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'sober' on houses",
+        "tier": "detail"
+      },
+      {
+        "quote": "cracker box",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "ordinary rural detail",
+        "tier": "detail"
+      },
+      {
+        "quote": "thousand details of color",
+        "category": "realism",
+        "sublabel": "Realism: complex char./guilt",
+        "why": "vivid memory under stress",
+        "tier": "core"
+      }
     ]
   },
   "p37-2": {
@@ -17,7 +44,13 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "cried, “Here they come!”", "category": "motif", "sublabel": "M: Noise/Sil", "why": "sudden alarm breaks calm", "tier": "core" }
+      {
+        "quote": "cried, “Here they come!”",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "sudden alarm breaks calm",
+        "tier": "core"
+      }
     ]
   },
   "p37-3": {
@@ -25,20 +58,53 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "rustling and muttering", "category": "motif", "sublabel": "M: Noise/Sil", "why": "tense anxious sounds", "tier": "detail" },
-      { "quote": "feverish desire to have every possible cartridge ready", "category": "theme", "sublabel": "T: Self-pres", "why": "anxious survival prep", "tier": "core" },
-      { "quote": "seven hundred new bonnets", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "fussy domestic simile", "tier": "core" }
+      {
+        "quote": "rustling and muttering",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "tense anxious sounds",
+        "tier": "detail"
+      },
+      {
+        "quote": "feverish desire to have every possible cartridge ready",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "anxious survival prep",
+        "tier": "core"
+      },
+      {
+        "quote": "seven hundred new bonnets",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "fussy domestic simile",
+        "tier": "core"
+      }
     ]
   },
   "p37-4": {
     "plot": "J ties red kerchief",
     "bracket": false,
     "vocab": [
-      { "word": "exquisite", "def": "careful, precise" }
+      {
+        "word": "exquisite",
+        "def": "careful, precise"
+      }
     ],
     "marks": [
-      { "quote": "red handkerchief", "category": "motif", "sublabel": "M: Red", "why": "foreshadows blood", "tier": "core" },
-      { "quote": "muffled roar of sound", "category": "motif", "sublabel": "M: Noise/Sil", "why": "spreading alarm", "tier": "detail" }
+      {
+        "quote": "red handkerchief",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "foreshadows blood",
+        "tier": "core"
+      },
+      {
+        "quote": "muffled roar of sound",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "spreading alarm",
+        "tier": "detail"
+      }
     ]
   },
   "p37-5": {
@@ -46,8 +112,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "“Here they come! Here they come!”", "category": "realism", "sublabel": "Realism: syntax/mood", "why": "clipped repetition builds panic", "tier": "detail" },
-      { "quote": "Gun locks clicked", "category": "motif", "sublabel": "M: Noise/Sil", "why": "sharp battle cue", "tier": "core" }
+      {
+        "quote": "“Here they come! Here they come!”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "clipped repetition builds panic",
+        "tier": "detail"
+      },
+      {
+        "quote": "Gun locks clicked",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "sharp battle cue",
+        "tier": "core"
+      }
     ]
   },
   "p38-1": {
@@ -55,18 +133,39 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "brown swarm", "category": "motif", "sublabel": "M: Animal", "why": "enemy like insects", "tier": "core" },
-      { "quote": "shrill yells", "category": "motif", "sublabel": "M: Noise/Sil", "why": "piercing rebel cry", "tier": "detail" }
+      {
+        "quote": "brown swarm",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "enemy like insects",
+        "tier": "core"
+      },
+      {
+        "quote": "shrill yells",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "piercing rebel cry",
+        "tier": "detail"
+      }
     ]
   },
   "p38-2": {
     "plot": "H doubts gun loaded",
     "bracket": false,
     "vocab": [
-      { "word": "faltering", "def": "losing strength" }
+      {
+        "word": "faltering",
+        "def": "losing strength"
+      }
     ],
     "marks": [
-      { "quote": "gun was not loaded", "category": "realism", "sublabel": "Realism: psych", "why": "panic blanks memory", "tier": "core" }
+      {
+        "quote": "gun was not loaded",
+        "category": "realism",
+        "sublabel": "Realism: complex char./guilt",
+        "why": "panic blanks memory",
+        "tier": "core"
+      }
     ]
   },
   "p38-3": {
@@ -74,21 +173,60 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "hatless general", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "disheveled unheroic leader", "tier": "core" },
-      { "quote": "“You’ve got to hold ’em back!”", "category": "realism", "sublabel": "Realism: dialect", "why": "colloquial command", "tier": "detail" },
-      { "quote": "shouted, savagely", "category": "motif", "sublabel": "M: Noise/Sil", "why": "frantic loud rage", "tier": "detail" }
+      {
+        "quote": "hatless general",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "disheveled unheroic leader",
+        "tier": "core"
+      },
+      {
+        "quote": "“You’ve got to hold ’em back!”",
+        "category": "realism",
+        "sublabel": "Realism: vernacular",
+        "why": "colloquial command",
+        "tier": "detail"
+      },
+      {
+        "quote": "shouted, savagely",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "frantic loud rage",
+        "tier": "detail"
+      }
     ]
   },
   "p38-4": {
     "plot": "Col stammers, scolds men",
     "bracket": false,
     "vocab": [
-      { "word": "agitation", "def": "nervous excitement" }
+      {
+        "word": "agitation",
+        "def": "nervous excitement"
+      }
     ],
     "marks": [
-      { "quote": "“A-all r-right, General, all right, by Gawd!", "category": "realism", "sublabel": "Realism: dialect", "why": "stammering fear speech", "tier": "core" },
-      { "quote": "scold like a wet parrot", "category": "motif", "sublabel": "M: Animal", "why": "comic bird simile", "tier": "core" },
-      { "quote": "regretted above everything his association", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "leader resents own men", "tier": "detail" }
+      {
+        "quote": "“A-all r-right, General, all right, by Gawd!",
+        "category": "realism",
+        "sublabel": "Realism: vernacular",
+        "why": "stammering fear speech",
+        "tier": "core"
+      },
+      {
+        "quote": "scold like a wet parrot",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "comic bird simile",
+        "tier": "core"
+      },
+      {
+        "quote": "regretted above everything his association",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "leader resents own men",
+        "tier": "detail"
+      }
     ]
   },
   "p38-5": {
@@ -96,30 +234,72 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "mumbling, as if to himself", "category": "motif", "sublabel": "M: Noise/Sil", "why": "quiet panic mutter", "tier": "detail" },
-      { "quote": "“Oh, we’re in for it now!", "category": "realism", "sublabel": "Realism: dialect", "why": "vernacular dread", "tier": "core" }
+      {
+        "quote": "mumbling, as if to himself",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "quiet panic mutter",
+        "tier": "detail"
+      },
+      {
+        "quote": "“Oh, we’re in for it now!",
+        "category": "realism",
+        "sublabel": "Realism: vernacular",
+        "why": "vernacular dread",
+        "tier": "core"
+      }
     ]
   },
   "p38-6": {
     "plot": "Capt tells men wait",
     "bracket": false,
     "vocab": [
-      { "word": "primers", "def": "children's first readers" }
+      {
+        "word": "primers",
+        "def": "children's first readers"
+      }
     ],
     "marks": [
-      { "quote": "congregation of boys with primers", "category": "motif", "sublabel": "M: Youth/Mat", "why": "soldiers treated like kids", "tier": "core" },
-      { "quote": "don’t be damned fools", "category": "realism", "sublabel": "Realism: dialect", "why": "profane officer speech", "tier": "detail" }
+      {
+        "quote": "congregation of boys with primers",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "soldiers treated like kids",
+        "tier": "core"
+      },
+      {
+        "quote": "don’t be damned fools",
+        "category": "realism",
+        "sublabel": "Realism: vernacular",
+        "why": "profane officer speech",
+        "tier": "detail"
+      }
     ]
   },
   "p38-7": {
     "plot": "H sweats like child",
     "bracket": false,
     "vocab": [
-      { "word": "urchin", "def": "mischievous young child" }
+      {
+        "word": "urchin",
+        "def": "mischievous young child"
+      }
     ],
     "marks": [
-      { "quote": "Perspiration streamed", "category": "realism", "sublabel": "Realism: gritty", "why": "sweat and dirt", "tier": "detail" },
-      { "quote": "soiled like that of a weeping urchin", "category": "motif", "sublabel": "M: Youth/Mat", "why": "childish fear image", "tier": "core" }
+      {
+        "quote": "Perspiration streamed",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "sweat and dirt",
+        "tier": "detail"
+      },
+      {
+        "quote": "soiled like that of a weeping urchin",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "childish fear image",
+        "tier": "core"
+      }
     ]
   },
   "p38-8": {
@@ -127,8 +307,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "foe-swarming field", "category": "motif", "sublabel": "M: Animal", "why": "insect enemy imagery", "tier": "core" },
-      { "quote": "ceased to debate", "category": "theme", "sublabel": "T: Self-pres", "why": "instinct overrides thought", "tier": "detail" }
+      {
+        "quote": "foe-swarming field",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "insect enemy imagery",
+        "tier": "core"
+      },
+      {
+        "quote": "ceased to debate",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "instinct overrides thought",
+        "tier": "detail"
+      }
     ]
   },
   "p39-1": {
@@ -136,8 +328,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "obedient well-balanced rifle", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'obedient' on rifle", "tier": "core" },
-      { "quote": "like an automatic affair", "category": "theme", "sublabel": "T: Nat", "why": "man becomes machine", "tier": "core" }
+      {
+        "quote": "obedient well-balanced rifle",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'obedient' on rifle",
+        "tier": "core"
+      },
+      {
+        "quote": "like an automatic affair",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "man becomes machine",
+        "tier": "core"
+      }
     ]
   },
   "p39-2": {
@@ -145,31 +349,79 @@
     "bracket": true,
     "vocab": [],
     "marks": [
-      { "quote": "became not a man but a member", "category": "motif", "sublabel": "M: Bro", "why": "individual joins group", "tier": "core" },
-      { "quote": "welded into a common personality", "category": "theme", "sublabel": "T: Nat", "why": "loss of free will", "tier": "core" },
-      { "quote": "commit a revolution from a hand", "category": "theme", "sublabel": "T: Self-pres", "why": "peer bond stops flight", "tier": "detail" }
+      {
+        "quote": "became not a man but a member",
+        "category": "motif",
+        "sublabel": "M: Bro",
+        "why": "individual joins group",
+        "tier": "core"
+      },
+      {
+        "quote": "welded into a common personality",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "loss of free will",
+        "tier": "core"
+      },
+      {
+        "quote": "commit a revolution from a hand",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "peer bond stops flight",
+        "tier": "detail"
+      }
     ]
   },
   "p39-3": {
     "plot": "Reg noise comforts H",
     "bracket": false,
     "vocab": [
-      { "word": "discomfited", "def": "defeated and confused" }
+      {
+        "word": "discomfited",
+        "def": "defeated and confused"
+      }
     ],
     "marks": [
-      { "quote": "noise gave him assurance", "category": "motif", "sublabel": "M: Noise/Sil", "why": "loudness calms fear", "tier": "core" },
-      { "quote": "It wheezed and banged", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'wheezed' on Reg", "tier": "core" }
+      {
+        "quote": "noise gave him assurance",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "loudness calms fear",
+        "tier": "core"
+      },
+      {
+        "quote": "It wheezed and banged",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'wheezed' on Reg",
+        "tier": "core"
+      }
     ]
   },
   "p39-4": {
     "plot": "H feels battle brotherhood",
     "bracket": true,
     "vocab": [
-      { "word": "fraternity", "def": "close brotherhood" }
+      {
+        "word": "fraternity",
+        "def": "close brotherhood"
+      }
     ],
     "marks": [
-      { "quote": "subtle battle brotherhood", "category": "motif", "sublabel": "M: Bro", "why": "bond stronger than cause", "tier": "core" },
-      { "quote": "mysterious fraternity born of the smoke", "category": "theme", "sublabel": "T: Manliness", "why": "shared danger unites men", "tier": "detail" }
+      {
+        "quote": "subtle battle brotherhood",
+        "category": "motif",
+        "sublabel": "M: Bro",
+        "why": "bond stronger than cause",
+        "tier": "core"
+      },
+      {
+        "quote": "mysterious fraternity born of the smoke",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "shared danger unites men",
+        "tier": "detail"
+      }
     ]
   },
   "p39-5": {
@@ -177,8 +429,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "like a carpenter", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "war feels like chore", "tier": "core" },
-      { "quote": "mass of blurred shapes", "category": "realism", "sublabel": "Realism: 3rd limited", "why": "restricted to H's dazed mind", "tier": "detail" }
+      {
+        "quote": "like a carpenter",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "war feels like chore",
+        "tier": "core"
+      },
+      {
+        "quote": "mass of blurred shapes",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "restricted to H's dazed mind",
+        "tier": "detail"
+      }
     ]
   },
   "p39-6": {
@@ -186,55 +450,142 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "blistering sweat", "category": "realism", "sublabel": "Realism: gritty", "why": "harsh bodily strain", "tier": "detail" },
-      { "quote": "burning roar filled his ears", "category": "motif", "sublabel": "M: Noise/Sil", "why": "deafening sensory overload", "tier": "core" }
+      {
+        "quote": "blistering sweat",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "harsh bodily strain",
+        "tier": "detail"
+      },
+      {
+        "quote": "burning roar filled his ears",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "deafening sensory overload",
+        "tier": "core"
+      }
     ]
   },
   "p39-7": {
     "plot": "H feels red rage",
     "bracket": false,
     "vocab": [
-      { "word": "exasperation", "def": "intense irritation" }
+      {
+        "word": "exasperation",
+        "def": "intense irritation"
+      }
     ],
     "marks": [
-      { "quote": "red rage", "category": "motif", "sublabel": "M: Red", "why": "anger turns bloody red", "tier": "core" },
-      { "quote": "well-meaning cow worried", "category": "motif", "sublabel": "M: Animal", "why": "soldier like cornered cow", "tier": "core" }
+      {
+        "quote": "red rage",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "anger turns bloody red",
+        "tier": "core"
+      },
+      {
+        "quote": "well-meaning cow worried",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "soldier like cornered cow",
+        "tier": "core"
+      }
     ]
   },
   "p40-1": {
     "plot": "H craves brutal melee",
     "bracket": false,
     "vocab": [
-      { "word": "impotency", "def": "helpless lack of power" }
+      {
+        "word": "impotency",
+        "def": "helpless lack of power"
+      }
     ],
     "marks": [
-      { "quote": "strangle with his fingers", "category": "theme", "sublabel": "T: Nat", "why": "primal violent instinct", "tier": "detail" },
-      { "quote": "rage into that of a driven beast", "category": "motif", "sublabel": "M: Animal", "why": "fear turns to beast", "tier": "core" }
+      {
+        "quote": "strangle with his fingers",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "primal violent instinct",
+        "tier": "detail"
+      },
+      {
+        "quote": "rage into that of a driven beast",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "fear turns to beast",
+        "tier": "core"
+      }
     ]
   },
   "p40-2": {
     "plot": "H fights choking smoke",
     "bracket": false,
     "vocab": [
-      { "word": "respite", "def": "brief relief" }
+      {
+        "word": "respite",
+        "def": "brief relief"
+      }
     ],
     "marks": [
-      { "quote": "swirling battle phantoms which were choking him", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'choking' on smoke", "tier": "core" },
-      { "quote": "as a babe being smothered", "category": "motif", "sublabel": "M: Youth/Mat", "why": "helpless infant panic", "tier": "core" }
+      {
+        "quote": "swirling battle phantoms which were choking him",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'choking' on smoke",
+        "tier": "core"
+      },
+      {
+        "quote": "as a babe being smothered",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "helpless infant panic",
+        "tier": "core"
+      }
     ]
   },
   "p40-3": {
     "plot": "Men chant, curse, whine",
     "bracket": false,
     "vocab": [
-      { "word": "imprecations", "def": "spoken curses" },
-      { "word": "querulous", "def": "whining, complaining" }
+      {
+        "word": "imprecations",
+        "def": "spoken curses"
+      },
+      {
+        "word": "querulous",
+        "def": "whining, complaining"
+      }
     ],
     "marks": [
-      { "quote": "wild, barbaric song", "category": "motif", "sublabel": "M: Noise/Sil", "why": "primal battle sounds", "tier": "core" },
-      { "quote": "monologue of a babe", "category": "motif", "sublabel": "M: Youth/Mat", "why": "childish fear babble", "tier": "detail" },
-      { "quote": "black procession of curious oaths", "category": "realism", "sublabel": "Realism: gritty", "why": "soldiers curse constantly", "tier": "detail" },
-      { "quote": "“Well, why don’t they support us?", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "petty complaint in battle", "tier": "core" }
+      {
+        "quote": "wild, barbaric song",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "primal battle sounds",
+        "tier": "core"
+      },
+      {
+        "quote": "monologue of a babe",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "childish fear babble",
+        "tier": "detail"
+      },
+      {
+        "quote": "black procession of curious oaths",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "soldiers curse constantly",
+        "tier": "detail"
+      },
+      {
+        "quote": "“Well, why don’t they support us?",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "petty complaint in battle",
+        "tier": "core"
+      }
     ]
   },
   "p40-4": {
@@ -242,7 +593,13 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "battle sleep", "category": "realism", "sublabel": "Realism: psych", "why": "numb dazed mindset", "tier": "core" }
+      {
+        "quote": "battle sleep",
+        "category": "realism",
+        "sublabel": "Realism: complex char./guilt",
+        "why": "numb dazed mindset",
+        "tier": "core"
+      }
     ]
   },
   "p40-5": {
@@ -250,10 +607,34 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "singular absence of heroic poses", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "real war looks clumsy", "tier": "core" },
-      { "quote": "bending and surging in their haste and rage", "category": "realism", "sublabel": "Realism: syntax/mood", "why": "urgent verbs build chaos mood", "tier": "detail" },
-      { "quote": "clanked and clanged with incessant din", "category": "motif", "sublabel": "M: Noise/Sil", "why": "harsh metallic noise", "tier": "detail" },
-      { "quote": "bobbed idiotically", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb/adv on box flaps", "tier": "detail" }
+      {
+        "quote": "singular absence of heroic poses",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "real war looks clumsy",
+        "tier": "core"
+      },
+      {
+        "quote": "bending and surging in their haste and rage",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "urgent verbs build chaos mood",
+        "tier": "detail"
+      },
+      {
+        "quote": "clanked and clanged with incessant din",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "harsh metallic noise",
+        "tier": "detail"
+      },
+      {
+        "quote": "bobbed idiotically",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb/adv on box flaps",
+        "tier": "detail"
+      }
     ]
   },
   "p41-1": {
@@ -261,19 +642,46 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "without apparent aim", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "chaotic unheroic shooting", "tier": "core" },
-      { "quote": "like puppets under a magician’s hand", "category": "theme", "sublabel": "T: Nat", "why": "men controlled by fate", "tier": "core" }
+      {
+        "quote": "without apparent aim",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "chaotic unheroic shooting",
+        "tier": "core"
+      },
+      {
+        "quote": "like puppets under a magician’s hand",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "men controlled by fate",
+        "tier": "core"
+      }
     ]
   },
   "p41-2": {
     "plot": "Officers howl and peer",
     "bracket": false,
     "vocab": [
-      { "word": "prodigal", "def": "wastefully abundant" }
+      {
+        "word": "prodigal",
+        "def": "wastefully abundant"
+      }
     ],
     "marks": [
-      { "quote": "neglected to stand in picturesque attitudes", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "officers look ridiculous", "tier": "core" },
-      { "quote": "dimensions of their howls", "category": "motif", "sublabel": "M: Noise/Sil", "why": "animalistic shouting", "tier": "detail" }
+      {
+        "quote": "neglected to stand in picturesque attitudes",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "officers look ridiculous",
+        "tier": "core"
+      },
+      {
+        "quote": "dimensions of their howls",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "animalistic shouting",
+        "tier": "detail"
+      }
     ]
   },
   "p41-3": {
@@ -281,23 +689,74 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "fled screaming", "category": "theme", "sublabel": "T: Self-pres", "why": "panic triggers flight", "tier": "detail" },
-      { "quote": "blubbering and staring with sheeplike eyes", "category": "motif", "sublabel": "M: Animal", "why": "coward like helpless sheep", "tier": "core" },
-      { "quote": "animal-like eyes", "category": "motif", "sublabel": "M: Animal", "why": "fear dehumanizes soldier", "tier": "detail" },
-      { "quote": "divinity expressed in the voice", "category": "theme", "sublabel": "T: Manliness", "why": "command forces compliance", "tier": "core" }
+      {
+        "quote": "fled screaming",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "panic triggers flight",
+        "tier": "detail"
+      },
+      {
+        "quote": "blubbering and staring with sheeplike eyes",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "coward like helpless sheep",
+        "tier": "core"
+      },
+      {
+        "quote": "animal-like eyes",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "fear dehumanizes soldier",
+        "tier": "detail"
+      },
+      {
+        "quote": "divinity expressed in the voice",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "command forces compliance",
+        "tier": "core"
+      }
     ]
   },
   "p41-4": {
     "plot": "Capt killed, men wounded",
     "bracket": true,
     "vocab": [
-      { "word": "ruefully", "def": "with sorrowful regret" }
+      {
+        "word": "ruefully",
+        "def": "with sorrowful regret"
+      }
     ],
     "marks": [
-      { "quote": "dropped here and there like bundles", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "death looks like cargo", "tier": "core" },
-      { "quote": "blood stream widely down his face", "category": "motif", "sublabel": "M: Red", "why": "graphic wound image", "tier": "core" },
-      { "quote": "“Oh!” he said, and ran", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "unheroic plain reaction", "tier": "detail" },
-      { "quote": "knee joint splintered", "category": "realism", "sublabel": "Realism: gritty", "why": "raw physical trauma", "tier": "detail" }
+      {
+        "quote": "dropped here and there like bundles",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "death looks like cargo",
+        "tier": "core"
+      },
+      {
+        "quote": "blood stream widely down his face",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "graphic wound image",
+        "tier": "core"
+      },
+      {
+        "quote": "“Oh!” he said, and ran",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "unheroic plain reaction",
+        "tier": "detail"
+      },
+      {
+        "quote": "knee joint splintered",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "raw physical trauma",
+        "tier": "detail"
+      }
     ]
   },
   "p42-1": {
@@ -305,19 +764,46 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "clinging desperately and crying", "category": "theme", "sublabel": "T: Self-pres", "why": "pathetic survival terror", "tier": "core" }
+      {
+        "quote": "clinging desperately and crying",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "pathetic survival terror",
+        "tier": "core"
+      }
     ]
   },
   "p42-2": {
     "plot": "Enemy charge is repulsed",
     "bracket": false,
     "vocab": [
-      { "word": "vindictive", "def": "spiteful, vengeful" }
+      {
+        "word": "vindictive",
+        "def": "spiteful, vengeful"
+      }
     ],
     "marks": [
-      { "quote": "exultant yell", "category": "motif", "sublabel": "M: Noise/Sil", "why": "victory cry erupts", "tier": "detail" },
-      { "quote": "vindictive popping", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'vindictive' on shots", "tier": "core" },
-      { "quote": "bits of dark débris", "category": "realism", "sublabel": "Realism: gritty", "why": "corpses look like trash", "tier": "core" }
+      {
+        "quote": "exultant yell",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "victory cry erupts",
+        "tier": "detail"
+      },
+      {
+        "quote": "vindictive popping",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'vindictive' on shots",
+        "tier": "core"
+      },
+      {
+        "quote": "bits of dark débris",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "corpses look like trash",
+        "tier": "core"
+      }
     ]
   },
   "p42-3": {
@@ -325,7 +811,13 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "whoop frenziedly. Many were silent", "category": "motif", "sublabel": "M: Noise/Sil", "why": "noise vs stunned quiet", "tier": "core" }
+      {
+        "quote": "whoop frenziedly. Many were silent",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "noise vs stunned quiet",
+        "tier": "core"
+      }
     ]
   },
   "p42-4": {
@@ -333,18 +825,39 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "grimy and dripping like a laborer", "category": "realism", "sublabel": "Realism: gritty", "why": "soldier looks like worker", "tier": "core" }
+      {
+        "quote": "grimy and dripping like a laborer",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "soldier looks like worker",
+        "tier": "core"
+      }
     ]
   },
   "p42-5": {
     "plot": "Men brag they held",
     "bracket": false,
     "vocab": [
-      { "word": "leering", "def": "smiling slyly" }
+      {
+        "word": "leering",
+        "def": "smiling slyly"
+      }
     ],
     "marks": [
-      { "quote": "“Well, we’ve helt ’em back", "category": "realism", "sublabel": "Realism: dialect", "why": "vernacular relief brag", "tier": "core" },
-      { "quote": "dirty smiles", "category": "motif", "sublabel": "M: Bro", "why": "shared filthy triumph", "tier": "detail" }
+      {
+        "quote": "“Well, we’ve helt ’em back",
+        "category": "realism",
+        "sublabel": "Realism: vernacular",
+        "why": "vernacular relief brag",
+        "tier": "core"
+      },
+      {
+        "quote": "dirty smiles",
+        "category": "motif",
+        "sublabel": "M: Bro",
+        "why": "shared filthy triumph",
+        "tier": "detail"
+      }
     ]
   },
   "p42-6": {
@@ -352,18 +865,39 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "joy of a man who at last finds leisure", "category": "realism", "sublabel": "Realism: psych", "why": "relief after tension", "tier": "core" }
+      {
+        "quote": "joy of a man who at last finds leisure",
+        "category": "realism",
+        "sublabel": "Realism: complex char./guilt",
+        "why": "relief after tension",
+        "tier": "core"
+      }
     ]
   },
   "p42-7": {
     "plot": "Twisted corpses litter ground",
     "bracket": false,
     "vocab": [
-      { "word": "contortions", "def": "twisted unnatural shapes" }
+      {
+        "word": "contortions",
+        "def": "twisted unnatural shapes"
+      }
     ],
     "marks": [
-      { "quote": "ghastly forms motionless", "category": "realism", "sublabel": "Realism: gritty", "why": "grotesque dead bodies", "tier": "core" },
-      { "quote": "dumped out upon the ground", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "no noble death pose", "tier": "core" }
+      {
+        "quote": "ghastly forms motionless",
+        "category": "realism",
+        "sublabel": "Realism: detail",
+        "why": "grotesque dead bodies",
+        "tier": "core"
+      },
+      {
+        "quote": "dumped out upon the ground",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "no noble death pose",
+        "tier": "core"
+      }
     ]
   },
   "p42-8": {
@@ -371,7 +905,13 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "aimed directly at him", "category": "realism", "sublabel": "Realism: psych", "why": "lingering paranoid fear", "tier": "core" }
+      {
+        "quote": "aimed directly at him",
+        "category": "realism",
+        "sublabel": "Realism: complex char./guilt",
+        "why": "lingering paranoid fear",
+        "tier": "core"
+      }
     ]
   },
   "p43-1": {
@@ -379,7 +919,13 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "remember its formula in the midst of confusion", "category": "theme", "sublabel": "T: Courage", "why": "calm routine amid chaos", "tier": "core" }
+      {
+        "quote": "remember its formula in the midst of confusion",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "calm routine amid chaos",
+        "tier": "core"
+      }
     ]
   },
   "p43-2": {
@@ -387,8 +933,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "guns squatted in a row like savage chiefs. They argued", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verbs 'squatted/argued'", "tier": "core" },
-      { "quote": "grim pow-wow", "category": "motif", "sublabel": "M: Noise/Sil", "why": "violent cannon exchange", "tier": "detail" }
+      {
+        "quote": "guns squatted in a row like savage chiefs. They argued",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verbs 'squatted/argued'",
+        "tier": "core"
+      },
+      {
+        "quote": "grim pow-wow",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "violent cannon exchange",
+        "tier": "detail"
+      }
     ]
   },
   "p43-3": {
@@ -396,18 +954,39 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "flow of blood", "category": "motif", "sublabel": "M: Red", "why": "wounded stream like blood", "tier": "core" },
-      { "quote": "torn body of the brigade", "category": "motif", "sublabel": "M: Bro", "why": "brigade bleeds as one body", "tier": "detail" }
+      {
+        "quote": "flow of blood",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "wounded stream like blood",
+        "tier": "core"
+      },
+      {
+        "quote": "torn body of the brigade",
+        "category": "motif",
+        "sublabel": "M: Bro",
+        "why": "brigade bleeds as one body",
+        "tier": "detail"
+      }
     ]
   },
   "p43-4": {
     "plot": "Masses fill distant woods",
     "bracket": false,
     "vocab": [
-      { "word": "protruding", "def": "sticking out" }
+      {
+        "word": "protruding",
+        "def": "sticking out"
+      }
     ],
     "marks": [
-      { "quote": "unnumbered thousands", "category": "theme", "sublabel": "T: Nat", "why": "tiny man vs vast war", "tier": "core" }
+      {
+        "quote": "unnumbered thousands",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "tiny man vs vast war",
+        "tier": "core"
+      }
     ]
   },
   "p43-5": {
@@ -415,8 +994,20 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "tiny battery", "category": "theme", "sublabel": "T: Nat", "why": "scale shrinks soldiers", "tier": "core" },
-      { "quote": "tiny riders were beating the tiny horses", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "unglamorous distant chaos", "tier": "detail" }
+      {
+        "quote": "tiny battery",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "scale shrinks soldiers",
+        "tier": "core"
+      },
+      {
+        "quote": "tiny riders were beating the tiny horses",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "unglamorous distant chaos",
+        "tier": "detail"
+      }
     ]
   },
   "p43-6": {
@@ -424,30 +1015,72 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "cheerings and clashes", "category": "motif", "sublabel": "M: Noise/Sil", "why": "distant battle din", "tier": "core" }
+      {
+        "quote": "cheerings and clashes",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "distant battle din",
+        "tier": "core"
+      }
     ]
   },
   "p43-7": {
     "plot": "Guns roar, flags wave",
     "bracket": false,
     "vocab": [
-      { "word": "oratorical", "def": "like public speeches" }
+      {
+        "word": "oratorical",
+        "def": "like public speeches"
+      }
     ],
     "marks": [
-      { "quote": "Batteries were speaking with thunderous oratorical effort", "category": "pers_anthro", "sublabel": "Anthro.", "why": "human verb 'speaking' on guns", "tier": "core" },
-      { "quote": "red in the stripes dominating", "category": "motif", "sublabel": "M: Red", "why": "blood color stands out", "tier": "core" }
+      {
+        "quote": "Batteries were speaking with thunderous oratorical effort",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'speaking' on guns",
+        "tier": "core"
+      },
+      {
+        "quote": "red in the stripes dominating",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "blood color stands out",
+        "tier": "core"
+      }
     ]
   },
   "p43-8": {
     "plot": "Flags thrill H again",
     "bracket": false,
     "vocab": [
-      { "word": "undaunted", "def": "not frightened" }
+      {
+        "word": "undaunted",
+        "def": "not frightened"
+      }
     ],
     "marks": [
-      { "quote": "old thrill at the sight of the emblems", "category": "theme", "sublabel": "T: Courage", "why": "romantic pride returns", "tier": "core" },
-      { "quote": "like beautiful birds", "category": "motif", "sublabel": "M: Animal", "why": "flags as brave birds", "tier": "detail" },
-      { "quote": "strangely undaunted", "category": "pers_anthro", "sublabel": "Pers.", "why": "human adj 'undaunted' on flags", "tier": "detail" }
+      {
+        "quote": "old thrill at the sight of the emblems",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "romantic pride returns",
+        "tier": "core"
+      },
+      {
+        "quote": "like beautiful birds",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "flags as brave birds",
+        "tier": "detail"
+      },
+      {
+        "quote": "strangely undaunted",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'undaunted' on flags",
+        "tier": "detail"
+      }
     ]
   },
   "p43-9": {
@@ -455,20 +1088,53 @@
     "bracket": false,
     "vocab": [],
     "marks": [
-      { "quote": "deep pulsating thunder", "category": "motif", "sublabel": "M: Noise/Sil", "why": "widespread battle roar", "tier": "detail" },
-      { "quote": "over there, and over there, and over there", "category": "realism", "sublabel": "Realism: syntax/mood", "why": "repetition widens battle scale", "tier": "core" },
-      { "quote": "supposed that all the battle was directly under his nose", "category": "motif", "sublabel": "M: Youth/Mat", "why": "naive self-centered view", "tier": "core" }
+      {
+        "quote": "deep pulsating thunder",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "widespread battle roar",
+        "tier": "detail"
+      },
+      {
+        "quote": "over there, and over there, and over there",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "repetition widens battle scale",
+        "tier": "core"
+      },
+      {
+        "quote": "supposed that all the battle was directly under his nose",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "naive self-centered view",
+        "tier": "core"
+      }
     ]
   },
   "p43-10": {
     "plot": "Indifferent nature shines calmly",
     "bracket": true,
     "vocab": [
-      { "word": "tranquilly", "def": "peacefully, calmly" }
+      {
+        "word": "tranquilly",
+        "def": "peacefully, calmly"
+      }
     ],
     "marks": [
-      { "quote": "Nature had gone tranquilly on with her golden process", "category": "theme", "sublabel": "T: Nat", "why": "indifferent natural world", "tier": "core" },
-      { "quote": "so much devilment", "category": "realism", "sublabel": "Realism: anti-rom.", "why": "war contrasts peaceful sky", "tier": "detail" }
+      {
+        "quote": "Nature had gone tranquilly on with her golden process",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "indifferent natural world",
+        "tier": "core"
+      },
+      {
+        "quote": "so much devilment",
+        "category": "realism",
+        "sublabel": "Realism: deflating",
+        "why": "war contrasts peaceful sky",
+        "tier": "detail"
+      }
     ]
   }
 }

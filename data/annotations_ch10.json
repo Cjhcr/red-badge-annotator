@@ -35,14 +35,14 @@
       {
         "quote": "“Well, he was a reg’lar jim-dandy fer nerve, wa’n’t he,”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "authentic vernacular praises Jim’s grit",
         "tier": "core"
       },
       {
         "quote": "He thoughtfully poked one of the docile hands with his foot.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "unflinching physical detail of corpse",
         "tier": "core"
       },
@@ -75,7 +75,7 @@
       {
         "quote": "his tongue lay dead in the tomb of his mouth",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "grief physically paralyzes Henry’s voice",
         "tier": "core"
       },
@@ -122,14 +122,14 @@
       {
         "quote": "He’s up an’ gone, ain’t ’e?",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "folksy understatement for Jim’s death",
         "tier": "detail"
       },
       {
         "quote": "I ain’t enjoying any great health m’self these days.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "dry irony masks fatal wounds",
         "tier": "core"
       }
@@ -143,7 +143,7 @@
       {
         "quote": "swinging uncertainly on his legs and that his face had turned to a shade of blue",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "stark clinical signs of shock",
         "tier": "core"
       }
@@ -157,7 +157,7 @@
       {
         "quote": "“you ain’t goin’ t’—not you, too.”",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "Henry panics at another death",
         "tier": "core"
       }
@@ -176,7 +176,7 @@
       {
         "quote": "“Nary die,”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "stubborn vernacular denies imminent death",
         "tier": "core"
       }
@@ -195,14 +195,14 @@
       {
         "quote": "“All I want is some pea soup an’ a good bed.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "humble domestic wish replaces glory",
         "tier": "core"
       },
       {
         "quote": "he repeated dreamfully.",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "early delirium fogs tattered man",
         "tier": "detail"
       }
@@ -216,14 +216,14 @@
       {
         "quote": "“I wonder where he came from. I left him over there.”",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "battlefield chaos disorients Henry’s sense",
         "tier": "detail"
       },
       {
         "quote": "turned toward the body as if to ask of it a question",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "corpse offers no heroic answers",
         "tier": "detail"
       }
@@ -237,7 +237,7 @@
       {
         "quote": "there ain’t no use in our stayin’ here an’ tryin’ t’ ask him anything.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "blunt vernacular accepts death’s silence",
         "tier": "detail"
       }
@@ -276,7 +276,7 @@
       {
         "quote": "“Well, he was a jim-dandy, wa’n’t ’e?”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "repetitive dialect serves as eulogy",
         "tier": "detail"
       }
@@ -297,7 +297,7 @@
       {
         "quote": "It remained laughing there in the grass.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "macabre rictus mocks the living",
         "tier": "core"
       }
@@ -318,7 +318,7 @@
       {
         "quote": "“I’m commencin’ t’ feel pretty damn’ bad.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "repeated dialect signals failing strength",
         "tier": "core"
       }
@@ -358,7 +358,7 @@
       {
         "quote": "Ye’d oughta see th’ swad a’ chil’ren I’ve got, an’ all like that.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "family talk humanizes dying soldier",
         "tier": "core"
       }
@@ -391,7 +391,7 @@
       {
         "quote": "I’d jest flop down, I would.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "deflates death into plain collapse",
         "tier": "core"
       }
@@ -410,7 +410,7 @@
       {
         "quote": "Yeh know Tom Jamison, he lives next door t’ me up home.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "rambling home anecdote shows delirium",
         "tier": "core"
       }
@@ -433,14 +433,14 @@
       {
         "quote": "I put up m’ hand t’ m’ head an’ when I looked at m’ fingers, I seen, sure ’nough, I was shot.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "blunt account of head wound",
         "tier": "core"
       },
       {
         "quote": "I got skeared when they was all a-shootin’ b’hind me an’ I run t’ beat all",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "honest vernacular admits battle fear",
         "tier": "core"
       },
@@ -461,14 +461,14 @@
       {
         "quote": "“There’s two of ’em—little ones—but they’re beginnin’ t’ have fun with me now.",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "stoic understatement for fatal bullets",
         "tier": "core"
       },
       {
         "quote": "I don’t b’lieve I kin walk much furder.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "quiet dialect signals nearing collapse",
         "tier": "detail"
       }
@@ -491,21 +491,21 @@
       {
         "quote": "It might be inside mostly, an’ them plays thunder. Where is it located?",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "innocent concern stabs Henry’s guilt",
         "tier": "core"
       },
       {
         "quote": "Yes, he was dead—stone dead.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "blunt anecdote of sudden death",
         "tier": "detail"
       },
       {
         "quote": "Yeh might have some queer kind ’a hurt yerself. Yeh can’t never tell. Where is your’n located?",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "repeated question exposes Henry’s shame",
         "tier": "core"
       }
@@ -528,7 +528,7 @@
       {
         "quote": "enraged against the tattered man, and could have strangled him",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "shame twists into violent resentment",
         "tier": "core"
       },
@@ -556,14 +556,14 @@
       {
         "quote": "little accent of despair in his voice",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "wounded man hurt by Henry’s hostility",
         "tier": "detail"
       },
       {
         "quote": "“Lord knows I’ve gota ’nough m’ own t’ tend to.”",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "humble vernacular highlights Henry’s cruelty",
         "tier": "core"
       }
@@ -582,7 +582,7 @@
       {
         "quote": "casting glances of hatred and contempt at the tattered man",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "guilt breeds cruelty toward witness",
         "tier": "core"
       },
@@ -615,7 +615,7 @@
       {
         "quote": "“Now—now—look—a—here, you Tom Jamison—now—I won’t have this—this here won’t do.",
         "category": "realism",
-        "sublabel": "Realism: dialect",
+        "sublabel": "Realism: vernacular",
         "why": "broken dashes capture delirious confusion",
         "tier": "core"
       }
@@ -629,7 +629,7 @@
       {
         "quote": "pointed vaguely. “Over there,”",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "evasive gesture avoids dying man",
         "tier": "detail"
       }
@@ -648,7 +648,7 @@
       {
         "quote": "His head was hanging forward and his words were slurred.",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "unsparing portrait of dying delirium",
         "tier": "core"
       },
@@ -702,7 +702,7 @@
       {
         "quote": "faced about angrily. “What?”",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "defensive anger masks deep guilt",
         "tier": "detail"
       }
@@ -730,7 +730,7 @@
       {
         "quote": "saw the tattered man wandering about helplessly in the field",
         "category": "realism",
-        "sublabel": "Realism: gritty",
+        "sublabel": "Realism: detail",
         "why": "haunting image of Henry’s abandonment",
         "tier": "core"
       }
@@ -756,7 +756,7 @@
       {
         "quote": "envied those men whose bodies lay strewn over the grass",
         "category": "realism",
-        "sublabel": "Realism: anti-rom.",
+        "sublabel": "Realism: deflating",
         "why": "shame makes death seem preferable",
         "tier": "detail"
       }
@@ -775,7 +775,7 @@
       {
         "quote": "simple questions of the tattered man had been knife thrusts to him",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "innocent concern feels like attack",
         "tier": "core"
       },
@@ -815,7 +815,7 @@
       {
         "quote": "not within the power of vigilance",
         "category": "realism",
-        "sublabel": "Realism: psych",
+        "sublabel": "Realism: complex char./guilt",
         "why": "paranoid certainty of eventual exposure",
         "tier": "core"
       },
