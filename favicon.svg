@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#181715" stroke="#3a3630" stroke-width="2"/>
+  <!-- Ribbon tails -->
+  <path d="M22 36 L17 56 L26 51 L31 56 L31 38 Z" fill="#991b1b"/>
+  <path d="M42 36 L47 56 L38 51 L33 56 L33 38 Z" fill="#b91c1c"/>
+  <!-- Crimson Badge Medallion -->
+  <circle cx="32" cy="27" r="17" fill="#dc2626" stroke="#fca5a5" stroke-width="1.5" stroke-opacity="0.35"/>
+  <circle cx="32" cy="27" r="13.5" fill="none" stroke="#f7f5f0" stroke-width="1.2" stroke-opacity="0.55"/>
+  <!-- 5-Point Courage Star -->
+  <polygon points="32,16.5 34.9,23.2 42.1,23.8 36.6,28.5 38.3,35.6 32,31.8 25.7,35.6 27.4,28.5 21.9,23.8 29.1,23.2" fill="#f7f5f0"/>
+</svg>
