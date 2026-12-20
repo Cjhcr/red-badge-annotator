@@ -1,0 +1,1141 @@
+{
+  "p63-1": {
+    "plot": "H drops behind TM",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "procession",
+        "def": "slow, solemn line"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "fell back in the procession until the tattered soldier was not in sight",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "H flees shame of questioning",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p63-2": {
+    "plot": "H feels visible guilt",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "sidelong",
+        "def": "oblique, furtive"
+      },
+      {
+        "word": "contemplating",
+        "def": "staring thoughtfully at"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The mob of men was bleeding.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "stark image of mass wounds",
+        "tier": "detail"
+      },
+      {
+        "quote": "letters of guilt he felt burned into his brow",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "internal shame feels publicly visible",
+        "tier": "core"
+      },
+      {
+        "quote": "continually casting sidelong glances",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "paranoid fear of exposure",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p63-3": {
+    "plot": "H envies wounded men",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "conceived",
+        "def": "imagined, believed"
+      },
+      {
+        "word": "peculiarly",
+        "def": "strangely, uniquely"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "conceived persons with torn bodies to be peculiarly happy",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "ironic envy of physical mutilation",
+        "tier": "core"
+      },
+      {
+        "quote": "a red badge of courage",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "titular symbol of earned bravery",
+        "tier": "core"
+      },
+      {
+        "quote": "regarded the wounded soldiers in an envious way",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "envies wounds as manhood proof",
+        "tier": "core"
+      }
+    ]
+  },
+  "p63-4": {
+    "plot": "Spectral soldier marches silently",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "spectral",
+        "def": "ghostly, phantom-like"
+      },
+      {
+        "word": "reproach",
+        "def": "rebuke, silent blame"
+      },
+      {
+        "word": "dogged",
+        "def": "stubborn, persistent"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The spectral soldier was at his side like a stalking reproach.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "dying man embodies H's guilt",
+        "tier": "core"
+      },
+      {
+        "quote": "taking infinite care not to arouse the passion of his wounds",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "visceral physical fragility of dying",
+        "tier": "detail"
+      },
+      {
+        "quote": "moan of great despair",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "suppressed agonized sound",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-1": {
+    "plot": "Soldier seeks a grave",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "like one who goes to choose a grave",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "foreshadows bleak, solitary death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p64-2": {
+    "plot": "H recognizes Jim Conklin",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "Tottering",
+        "def": "staggering unsteadily"
+      },
+      {
+        "word": "waxlike",
+        "def": "pale, corpse-like"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "start as if bitten",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "instinctive physical recoil of shock",
+        "tier": "detail"
+      },
+      {
+        "quote": "slowly turned his waxlike features toward him",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "corpse-like pallor of dying friend",
+        "tier": "core"
+      }
+    ]
+  },
+  "p64-3": {
+    "plot": "H screams Jim's name",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Gawd! Jim Conklin!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "colloquial exclamation shows raw shock",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-4": {
+    "plot": "J greets H calmly",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "commonplace",
+        "def": "ordinary, everyday"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "made a little commonplace smile. “Hello, Henry,” he said.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "understated greeting undercuts melodrama",
+        "tier": "core"
+      }
+    ]
+  },
+  "p64-5": {
+    "plot": "H stammers in shock",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Oh, Jim—oh, Jim—oh, Jim—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "broken repetition conveys stunned grief",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-6": {
+    "plot": "J shows bloody hand",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "gory",
+        "def": "covered in blood"
+      },
+      {
+        "word": "monotonous",
+        "def": "flat, unvarying tone"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "curious red and black combination of new blood and old blood",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "layered blood makes wounds concrete",
+        "tier": "core"
+      },
+      {
+        "quote": "“I thought mebbe yeh got keeled over. There been thunder t’ pay t’-day. I was worryin’ about it a good deal.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "plain speech shows loyal concern",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-7": {
+    "plot": "H keeps lamenting J",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "lamented",
+        "def": "mourned aloud"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Oh, Jim—oh, Jim—oh, Jim—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "helpless refrain shows speechlessness",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-8": {
+    "plot": "J bewildered by shooting",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "reiterated",
+        "def": "repeated over again"
+      },
+      {
+        "word": "bewildered",
+        "def": "confused, dazed"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“An’, Lord, what a circus! An’, b’jiminey, I got shot—I got shot. Yes, b’jiminey, I got shot.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "folksy vernacular contrasts mortal wound",
+        "tier": "core"
+      },
+      {
+        "quote": "as if he did not know how it came about",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "war injury feels random, unheroic",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-9": {
+    "plot": "Other wounded move on",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "dragging their own tragedies toward the rear",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "suffering is private and exhausting",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p64-10": {
+    "plot": "J trembles with dread",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "semblance",
+        "def": "outward appearance"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "His face turned to a semblance of gray paste.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "bloodless pallor signals imminent death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p65-1": {
+    "plot": "J fears artillery wheels",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "I’m ’fraid I’ll fall down—an’ then yeh know—them damned artillery wagons—they like as not ’ll run over me.",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "dying soldier dreads mechanical crushing",
+        "tier": "core"
+      }
+    ]
+  },
+  "p65-2": {
+    "plot": "H swears to help",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "hysterically",
+        "def": "with frantic emotion"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“I’ll take care of yeh, Jim! I’ll take care of yeh! I swear t’ Gawd I will!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "frantic vow shows desperate loyalty",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-3": {
+    "plot": "J begs for assurance",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "beseeched",
+        "def": "begged urgently"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Sure—will yeh, Henry?” the tall soldier beseeched.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "stoic veteran reduced to pleading",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-4": {
+    "plot": "H chokes on sobs",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "could not speak accurately because of the gulpings in his throat",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "physical detail of raw grief",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-5": {
+    "plot": "J clings like baby",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "babelike",
+        "def": "helpless as infant"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He now hung babelike to the youth’s arm.",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "death strips veteran to infant",
+        "tier": "core"
+      },
+      {
+        "quote": "“I was allus a good friend t’ yeh, wa’n’t I, Henry? I’ve allus been a pretty good feller, ain’t I?",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "humble dialect intensifies pathetic plea",
+        "tier": "core"
+      }
+    ]
+  },
+  "p65-6": {
+    "plot": "J waits in anxiety",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "piteous",
+        "def": "arousing deep pity"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "paused in piteous anxiety to await his friend’s reply",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "fragile need for reassurance",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-7": {
+    "plot": "H overwhelmed by anguish",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "scorched",
+        "def": "burned painfully"
+      },
+      {
+        "word": "strove",
+        "def": "struggled hard"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "reached an anguish where the sobs scorched him",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "grief renders H physically mute",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-8": {
+    "plot": "J resumes spectral march",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "specter",
+        "def": "ghost, apparition"
+      },
+      {
+        "word": "stonily",
+        "def": "rigidly, without emotion"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He became again the grim, stalking specter of a soldier.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "death detaches J from comrades",
+        "tier": "core"
+      },
+      {
+        "quote": "“No—no—no—leave me be—leave me be—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "insistent dashes convey trance-like withdrawal",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-9": {
+    "plot": "J brushes H aside",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "His look was fixed again upon the unknown.",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "outsider view of approaching death",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-10": {
+    "plot": "H compelled to follow",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "The youth had to follow.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "blunt sentence mirrors helpless compulsion",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p65-11": {
+    "plot": "TM warns of battery",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "helitywhoop",
+        "def": "recklessly fast"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Ye’d better take ’im outa th’ road, pardner. There’s a batt’ry comin’ helitywhoop down th’ road an’ he’ll git runned over.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "urgent vernacular highlights real danger",
+        "tier": "core"
+      }
+    ]
+  },
+  "p66-1": {
+    "plot": "TM marvels at J",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "Where th’ blazes does hi git his stren’th from?”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "colloquial awe at dying endurance",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-2": {
+    "plot": "H shakes hands helplessly",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "He was shaking his hands helplessly.",
+        "category": "theme",
+        "sublabel": "T: Innocence",
+        "why": "H is powerless before death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p66-3": {
+    "plot": "H coaxes J off-road",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "coaxed",
+        "def": "gently persuaded"
+      }
+    ],
+    "marks": []
+  },
+  "p66-4": {
+    "plot": "J dimly understands H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "vacantly",
+        "def": "blankly, without focus"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Oh! Inteh th’ fields? Oh!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "fading awareness in simple speech",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-5": {
+    "plot": "J walks into grass",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "He started blindly through the grass.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "terse line emphasizes trancelike movement",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-6": {
+    "plot": "Battery passes; TM cries",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "jouncing",
+        "def": "bouncing, jolting hard"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "lashing riders and jouncing guns of the battery",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "chaotic, indifferent war machinery",
+        "tier": "detail"
+      },
+      {
+        "quote": "shrill outcry from the tattered man",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "sudden cry breaks tense movement",
+        "tier": "core"
+      }
+    ]
+  },
+  "p66-7": {
+    "plot": "TM yells J runs",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Gawd! He’s runnin’!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "raw shock at dying sprint",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-8": {
+    "plot": "H and TM chase",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "singular",
+        "def": "strange, extraordinary"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "running in a staggering and stumbling way toward a little clump of bushes",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "wounded animal seeking hidden brush",
+        "tier": "core"
+      },
+      {
+        "quote": "There was a singular race.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "deadpan understatement of macabre chase",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-9": {
+    "plot": "H pleads with J",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Jim—Jim—what are you doing—what makes you do this way—you’ll hurt yerself.”",
+        "category": "theme",
+        "sublabel": "T: Innocence",
+        "why": "H still denies J's impending death",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-10": {
+    "plot": "J seeks mystic spot",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "mystic",
+        "def": "mysterious, spiritual"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "keeping his eyes fastened on the mystic place of his intentions",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "death's purpose remains inscrutable to H",
+        "tier": "core"
+      }
+    ]
+  },
+  "p66-11": {
+    "plot": "H questions J aghast",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "aghast",
+        "def": "struck with horror"
+      },
+      {
+        "word": "quaveringly",
+        "def": "in trembling voice"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Where yeh goin’, Jim? What you thinking about? Where you going?",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "rapid questions reflect panicking mind",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p66-12": {
+    "plot": "J begs privacy",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "relentless",
+        "def": "unyielding, persistent"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "faced about as upon relentless pursuers",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "cornered creature turning on hunters",
+        "tier": "detail"
+      },
+      {
+        "quote": "“Leave me be, can’t yeh? Leave me be for a minnit.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "plain plea for dignity in death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-1": {
+    "plot": "H recoils in daze",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "recoiled",
+        "def": "flinched back sharply"
+      }
+    ],
+    "marks": []
+  },
+  "p67-2": {
+    "plot": "J's rite awes watchers",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "lurching",
+        "def": "staggering heavily"
+      },
+      {
+        "word": "devotee",
+        "def": "fanatical worshipper"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "sneaking as if whipped",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "cowed men compared to beaten dogs",
+        "tier": "detail"
+      },
+      {
+        "quote": "a devotee of a mad religion, blood-sucking, muscle-wrenching, bone-crushing",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "war framed as grotesque blood cult",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-3": {
+    "plot": "J reaches death rendezvous",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "rendezvous",
+        "def": "appointed meeting place"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "His spare figure was erect; his bloody hands were quietly at his side.",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "stoic posture facing death upright",
+        "tier": "core"
+      },
+      {
+        "quote": "He was at the rendezvous.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "short sentence seals fatal appointment",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-4": {
+    "plot": "Silence falls",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "There was a silence.",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "hush heightens dread before death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-5": {
+    "plot": "J's chest heaves violently",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "as if an animal was within and was kicking and tumbling furiously to be free",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "life struggles like trapped beast",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-6": {
+    "plot": "H sinks wailing down",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "writhe",
+        "def": "twist in agony"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "This spectacle of gradual strangulation made the youth writhe",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "unflinching agony shatters battle illusions",
+        "tier": "core"
+      }
+    ]
+  },
+  "p67-7": {
+    "plot": "H calls J's name",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Jim—Jim—Jim—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "desperate cry into approaching silence",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p67-8": {
+    "plot": "J refuses touch again",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Leave me be—don’t tech me—leave me be—”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "dying demand for solitary endurance",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p67-9": {
+    "plot": "Second silence holds",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "There was another silence while he waited.",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "suspended quiet precedes final spasm",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p67-10": {
+    "plot": "J stiffens with dignity",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "ague",
+        "def": "violent shivering fit"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "shaken by a prolonged ague",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "clinical symptom of fatal shock",
+        "tier": "detail"
+      },
+      {
+        "quote": "a curious and profound dignity in the firm lines of his awful face",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "quiet composure elevates dying soldier",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-1": {
+    "plot": "J's grotesque death dance",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "hornpipe",
+        "def": "lively sailor's dance"
+      },
+      {
+        "word": "implike",
+        "def": "mischievous, goblin-like"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "invaded by a creeping strangeness that slowly enveloped him",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "non-human strangeness performs verb 'invaded'",
+        "tier": "detail"
+      },
+      {
+        "quote": "dance a sort of hideous hornpipe",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "grotesque spasms mock heroic death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-2": {
+    "plot": "J falls like tree",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "rending",
+        "def": "tearing, ripping apart"
+      },
+      {
+        "word": "contortion",
+        "def": "violent body twist"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "There was a slight rending sound.",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "small tearing sound marks death",
+        "tier": "detail"
+      },
+      {
+        "quote": "swing forward, slow and straight, in the manner of a falling tree",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "human collapse mirrors felled timber",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-3": {
+    "plot": "J's body bounces",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "The body seemed to bounce a little way from the earth.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "jarring physics of dead weight",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-4": {
+    "plot": "H watches spellbound",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "spellbound",
+        "def": "transfixed, entranced"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "His face had been twisted into an expression of every agony he had imagined for his friend.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "empathy etches J's pain on H",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p68-5": {
+    "plot": "Dead J seems laughing",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "pastelike",
+        "def": "chalky, lifeless gray"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "gazed upon the pastelike face. The mouth was open and the teeth showed in a laugh.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "macabre death grin mocks sentimentality",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-6": {
+    "plot": "J's side looks wolf-chewed",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "the side looked as if it had been chewed by wolves",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "mangled wound evokes savage predation",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-7": {
+    "plot": "H rages at battlefield",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "livid",
+        "def": "furiously angry"
+      },
+      {
+        "word": "philippic",
+        "def": "bitter verbal attack"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "turned, with sudden, livid rage, toward the battlefield. He shook his fist.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "grief erupts into impotent fury",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-8": {
+    "plot": "H curses war",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Hell—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "cut-off curse shows futile protest",
+        "tier": "core"
+      }
+    ]
+  },
+  "p68-9": {
+    "plot": "Red wafer sun hangs",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "wafer",
+        "def": "thin communion disc"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The red sun",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "blood-colored sun caps Jim's death",
+        "tier": "core"
+      },
+      {
+        "quote": "pasted in the sky like a wafer.",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "indifferent cosmos mocks sacrificial rite",
+        "tier": "core"
+      }
+    ]
+  }
+}

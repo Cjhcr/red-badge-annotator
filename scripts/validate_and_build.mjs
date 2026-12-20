@@ -6,7 +6,7 @@ const DATA_DIR = path.join(ROOT, 'data');
 
 const ALLOWED_SUBLABELS = {
   pers_anthro: new Set(['Pers.', 'Anthro.']),
-  theme: new Set(['T: Courage', 'T: Self-pres', 'T: Nat', 'T: Manliness']),
+  theme: new Set(['T: Courage', 'T: Self-pres', 'T: Nat', 'T: Manliness', 'T: Innocence']),
   motif: new Set(['M: Youth/Mat', 'M: Noise/Sil', 'M: Animal', 'M: Bro', 'M: Red']),
   realism: new Set([
     'Realism: dialect',
@@ -27,7 +27,7 @@ function countWords(s) {
 function main() {
   const skeleton = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'pages_skeleton.json'), 'utf8'));
   const merged = {};
-  for (const ch of [5, 6, 7, 8]) {
+  for (const ch of [5, 6, 7, 8, 9, 10, 11, 12]) {
     const chData = JSON.parse(fs.readFileSync(path.join(DATA_DIR, `annotations_ch${ch}.json`), 'utf8'));
     Object.assign(merged, chData);
   }
@@ -155,8 +155,8 @@ function main() {
       title: 'The Red Badge of Courage',
       author: 'Stephen Crane',
       edition: 'Collins Classics',
-      chapters: 'Ch. 5–8',
-      pageRange: 'p. 37–62',
+      chapters: 'Ch. 5–12',
+      pageRange: 'p. 37–87',
       totalPages: builtPages.length,
       totalParagraphs: builtPages.reduce((s, p) => s + p.paragraphs.length, 0),
       totalMarks,

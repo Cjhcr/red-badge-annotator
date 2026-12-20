@@ -1,0 +1,1171 @@
+{
+  "p74-1": {
+    "plot": "Battle roar approaches H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "filtered",
+        "def": "slowly released, let through"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "furnace roar of the battle was growing louder",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "escalating sound signals approaching combat",
+        "tier": "core"
+      },
+      {
+        "quote": "The woods filtered men and the fields became dotted.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "detached visual of scattered retreating troops",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p74-2": {
+    "plot": "Panicked supply wagons flee",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "hillock",
+        "def": "small hill or mound"
+      },
+      {
+        "word": "exhortations",
+        "def": "urgent pleas or commands"
+      },
+      {
+        "word": "imprecations",
+        "def": "spoken curses or oaths"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "crying mass of wagons",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'crying' modifies wagons",
+        "tier": "detail"
+      },
+      {
+        "quote": "Fear was sweeping it all along.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "contagious panic drives the retreat",
+        "tier": "detail"
+      },
+      {
+        "quote": "white-topped wagons strained and stumbled",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verbs 'strained, stumbled' on wagons",
+        "tier": "detail"
+      },
+      {
+        "quote": "like fat sheep",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "wagons likened to panicked livestock",
+        "tier": "core"
+      }
+    ]
+  },
+  "p74-3": {
+    "plot": "Retreat comforts guilty H",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "symmetrical",
+        "def": "balanced, logically justified"
+      },
+      {
+        "word": "vindication",
+        "def": "proof of being right"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The youth felt comforted in a measure by this sight. They were all retreating.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "H rationalizes desertion via others' retreat",
+        "tier": "core"
+      },
+      {
+        "quote": "terror-stricken wagons",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'terror-stricken' on wagons",
+        "tier": "core"
+      },
+      {
+        "quote": "They fled like soft, ungainly animals.",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "retreating wagons compared to clumsy beasts",
+        "tier": "detail"
+      },
+      {
+        "quote": "pleasure to him in watching the wild march of this vindication",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "self-justification overrides concern for army",
+        "tier": "core"
+      }
+    ]
+  },
+  "p74-4": {
+    "plot": "Infantry column marches forward",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "sinuous",
+        "def": "winding, curving smoothly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "calm head of a forward-going column",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'calm' modifies column head",
+        "tier": "core"
+      },
+      {
+        "quote": "sinuous movement of a serpent",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "advancing army compared to a snake",
+        "tier": "core"
+      }
+    ]
+  },
+  "p75-1": {
+    "plot": "Column forces through tangle",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "teamsters",
+        "def": "wagon drivers"
+      },
+      {
+        "word": "oaths",
+        "def": "profane curses"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "butted mules with their musket stocks",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "brutal physical friction behind the lines",
+        "tier": "detail"
+      },
+      {
+        "quote": "indifferent to all howls",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "focused soldiers ignore chaotic shouting",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p75-2": {
+    "plot": "Advancing men show pride",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "din",
+        "def": "loud, continuous uproar"
+      },
+      {
+        "word": "dribble",
+        "def": "trickle away weakly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "heart of the din",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "battle defined by its central roar",
+        "tier": "detail"
+      },
+      {
+        "quote": "eager rush of the enemy",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'eager' modifies rush",
+        "tier": "detail"
+      },
+      {
+        "quote": "They felt the pride of their onward movement",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "contrasts resolute fighters with H's flight",
+        "tier": "core"
+      },
+      {
+        "quote": "backs of the officers were very rigid",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "stiff posture projects martial discipline",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p75-3": {
+    "plot": "H envies chosen fighters",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "woe",
+        "def": "deep sorrow, misery"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "black weight of his woe returned to him",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "shame instantly replaces H's brief comfort",
+        "tier": "core"
+      },
+      {
+        "quote": "weapons of flame and banners of sunlight",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "H romanticizes soldiers into mythic beings",
+        "tier": "core"
+      },
+      {
+        "quote": "He could never be like them. He could have wept in his longings.",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "childlike yearning highlights H's immaturity",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p75-4": {
+    "plot": "H blames indefinite fate",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "malediction",
+        "def": "spoken curse, condemnation"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "It—whatever it was—was responsible for him, he said. There lay the fault.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "H externalizes guilt onto vague fate",
+        "tier": "core"
+      }
+    ]
+  },
+  "p75-5": {
+    "plot": "H admires column's haste",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "forlorn",
+        "def": "pitifully sad, abandoned"
+      },
+      {
+        "word": "seething",
+        "def": "churning, agitated"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "Heroes, he thought, could find excuses in that long seething lane.",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "H still equates courage with grand drama",
+        "tier": "detail"
+      },
+      {
+        "quote": "make excuses to the stars",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "ironic appeal to indifferent cosmic witness",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p75-6": {
+    "plot": "H begins heroic daydream",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "grim",
+        "def": "forbidding, harsh"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He wondered what those men had eaten",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "naive thought shows H's narrow perspective",
+        "tier": "detail"
+      },
+      {
+        "quote": "throw off himself and become a better",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "desire to shed cowardly immature self",
+        "tier": "detail"
+      },
+      {
+        "quote": "a blue desperate figure",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "launches H's theatrical war fantasy",
+        "tier": "core"
+      }
+    ]
+  },
+  "p76-1": {
+    "plot": "H fantasizes glorious death",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "lurid",
+        "def": "vivid, fiery, sensational"
+      },
+      {
+        "word": "pathos",
+        "def": "quality evoking pity"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "leading lurid charges with one knee forward and a broken blade high",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "melodramatic heroic pose mocks war romance",
+        "tier": "core"
+      },
+      {
+        "quote": "crimson and steel assault",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "blood color glamorized in H's fantasy",
+        "tier": "core"
+      },
+      {
+        "quote": "magnificent pathos of his dead body",
+        "category": "theme",
+        "sublabel": "T: Innocence",
+        "why": "vainly imagines death as noble spectacle",
+        "tier": "core"
+      }
+    ]
+  },
+  "p76-2": {
+    "plot": "War fantasy uplifts H",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "frenzy",
+        "def": "wild, uncontrolled excitement"
+      },
+      {
+        "word": "sublime",
+        "def": "exalted, grandly noble"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "music of the trampling feet, the sharp voices, the clanking arms",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "battle sounds romanticized into thrilling music",
+        "tier": "detail"
+      },
+      {
+        "quote": "soar on the red wings of war",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "red symbolizes intoxicating martial glory",
+        "tier": "core"
+      },
+      {
+        "quote": "For a few moments he was sublime.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "ironic narrator undercuts H's fleeting grandeur",
+        "tier": "core"
+      }
+    ]
+  },
+  "p76-3": {
+    "plot": "H imagines throttling calamity",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "haggard",
+        "def": "exhausted and gaunt"
+      },
+      {
+        "word": "throttle",
+        "def": "strangle, choke"
+      },
+      {
+        "word": "calamity",
+        "def": "great disaster"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "seize and throttle the dark, leering witch of calamity",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "storybook imagery shows H's delusional heroism",
+        "tier": "core"
+      }
+    ]
+  },
+  "p76-4": {
+    "plot": "Practical doubts stall H",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "He hesitated, balancing awkwardly on one foot.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "clumsy posture punctures H's sublime fantasy",
+        "tier": "core"
+      }
+    ]
+  },
+  "p76-5": {
+    "plot": "H realizes no rifle",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "profuse",
+        "def": "abundant, scattered everywhere"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He had no rifle; he could not fight with his hands",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "mundane reality deflates heroic impulse",
+        "tier": "core"
+      },
+      {
+        "quote": "rifles could be had for the picking. They were extraordinarily profuse.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "casual note of battlefield carnage debris",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p76-6": {
+    "plot": "H debates finding regiment",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "it would be a miracle if he found his regiment. Well, he could fight with any regiment.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "internal back-and-forth stalls real action",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p76-7": {
+    "plot": "H steps cautiously forward",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "stepped as if he expected to tread upon some explosive thing",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "hesitant gait mirrors paralyzing inner conflict",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p76-8": {
+    "plot": "H dreads comrades' eyes",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "cowled",
+        "def": "hooded, concealed"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He would truly be a worm",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "self-loathing lowers H to lowly creature",
+        "tier": "core"
+      },
+      {
+        "quote": "marks of his flight upon him",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "fears visible stigma of failed manhood",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p76-9": {
+    "plot": "H fears painful questioning",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "scrutiny",
+        "def": "critical, close inspection"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "felt the scrutiny of his companions as he painfully labored through some lies",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "preemptive shame about fabricating an excuse",
+        "tier": "core"
+      }
+    ]
+  },
+  "p77-1": {
+    "plot": "Debates drain H's courage",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "expended",
+        "def": "used up, exhausted"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "Eventually, his courage expended itself upon these objections. The debates drained him of his fire.",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "overthinking exhausts H's brittle resolve",
+        "tier": "core"
+      }
+    ]
+  },
+  "p77-2": {
+    "plot": "H accepts plan's defeat",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "formidable",
+        "def": "daunting, hard to overcome"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He was not cast down by this defeat of his plan",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "secretly relieved to abandon returning",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p77-3": {
+    "plot": "Physical ailments shatter heroism",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "ailments",
+        "def": "bodily pains, illnesses"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "various ailments had begun to cry out",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'cry out' on ailments",
+        "tier": "core"
+      },
+      {
+        "quote": "impossible for him to see himself in a heroic light. He tumbled headlong.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "bodily misery crashes H's lofty idealism",
+        "tier": "core"
+      }
+    ]
+  },
+  "p77-4": {
+    "plot": "Thirst, hunger overwhelm H",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "tottered",
+        "def": "walked unsteadily, swayed"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "Each bone of his body had an ache in it",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "unflinching physical toll of marching/fleeing",
+        "tier": "core"
+      },
+      {
+        "quote": "His feet were like two sores.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "raw sensory detail grounds war reality",
+        "tier": "core"
+      },
+      {
+        "quote": "his body was calling for food",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'calling' on H's body",
+        "tier": "detail"
+      },
+      {
+        "quote": "Small patches of green mist floated before his vision.",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "subjective dizziness conveys extreme exhaustion",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p77-5": {
+    "plot": "H despises craven self",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "beset",
+        "def": "attacked from all sides"
+      },
+      {
+        "word": "craven",
+        "def": "contemptibly cowardly"
+      },
+      {
+        "word": "loon",
+        "def": "foolish, crazy person"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "his capacity for self-hate was multiplied",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "physical weakness deepens H's self-loathing",
+        "tier": "core"
+      },
+      {
+        "quote": "He was a craven loon.",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "bird epithet degrades H's self-image",
+        "tier": "core"
+      },
+      {
+        "quote": "Those pictures of glory were piteous things.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "H briefly sees through romantic delusions",
+        "tier": "core"
+      }
+    ]
+  },
+  "p77-6": {
+    "plot": "H hovers near battle",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "vicinity",
+        "def": "nearby area, surroundings"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "A certain mothlike quality within him kept him in the vicinity of the battle.",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "H drawn helplessly to danger like moth",
+        "tier": "core"
+      }
+    ]
+  },
+  "p77-7": {
+    "plot": "H hopes army loses",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "unprecedented",
+        "def": "never experienced before"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "a defeat for the army this time might mean many favorable things for him",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "egoistic survival instinct trumps loyalty",
+        "tier": "core"
+      },
+      {
+        "quote": "in a half-apologetic manner to his conscience",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "mental gymnastics excuse traitorous wish",
+        "tier": "core"
+      }
+    ]
+  },
+  "p78-1": {
+    "plot": "Defeat would hide desertion",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "sullen",
+        "def": "gloomy, resentfully silent"
+      },
+      {
+        "word": "virtuous",
+        "def": "morally good, righteous"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "scurry like chickens",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "fleeing soldiers reduced to frightened fowl",
+        "tier": "core"
+      },
+      {
+        "quote": "if he himself could believe in his virtuous perfection, he conceived that there would be small trouble in convincing all others",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "exposes H's desperate self-deception logic",
+        "tier": "core"
+      },
+      {
+        "quote": "sullen brothers in distress",
+        "category": "motif",
+        "sublabel": "M: Bro",
+        "why": "twisted hope for shared shame",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p78-2": {
+    "plot": "H sacrifices scapegoat general",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "ditties",
+        "def": "short, trivial songs"
+      },
+      {
+        "word": "compunctions",
+        "def": "pangs of guilt"
+      },
+      {
+        "word": "barbs",
+        "def": "sharp, cutting criticisms"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "shrilling voices of the people at home would pipe dismally",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "mocking sound depicts shallow civilian outrage",
+        "tier": "detail"
+      },
+      {
+        "quote": "He of course felt no compunctions for proposing a general as a sacrifice.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "dry irony highlights H's selfish rationalization",
+        "tier": "core"
+      },
+      {
+        "quote": "in this case a general was of no consequence to the youth",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "H gladly trades others to protect ego",
+        "tier": "core"
+      }
+    ]
+  },
+  "p78-3": {
+    "plot": "H paints self prophet",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "seer",
+        "def": "prophet, one who foresees"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "he had fled early because of his superior powers of perception",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "absurd mental twist turns cowardice into wisdom",
+        "tier": "core"
+      },
+      {
+        "quote": "A serious prophet upon predicting a flood should be the first man to climb a tree.",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "comically rationalizes flight as smart foresight",
+        "tier": "core"
+      }
+    ]
+  },
+  "p78-4": {
+    "plot": "H craves moral salve",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "salve",
+        "def": "soothing ointment, relief"
+      },
+      {
+        "word": "despicable",
+        "def": "deserving hatred, contemptible"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "wear the sore badge of his dishonor through life",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "inverts title's red badge into shame",
+        "tier": "core"
+      },
+      {
+        "quote": "his heart continually assuring him",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "human verb 'assuring' on H's heart",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p79-1": {
+    "plot": "Guilt would show publicly",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "making it, through his actions, apparent to all men",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "fears inner shame will betray itself",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p79-2": {
+    "plot": "Victory would doom H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "wretch",
+        "def": "miserable, despised person"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "If the army had gone gloriously on he would be lost.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "anaphora of 'If' builds trapped anxiety",
+        "tier": "core"
+      },
+      {
+        "quote": "their indifferent feet",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adj 'indifferent' modifies feet",
+        "tier": "core"
+      }
+    ]
+  },
+  "p79-3": {
+    "plot": "H denounces selfish thoughts",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "unutterably",
+        "def": "beyond words, completely"
+      },
+      {
+        "word": "fiend",
+        "def": "evil spirit, demon"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He denounced himself as a villain. He said that he was the most unutterably selfish man in existence.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "conscience swings violently to self-condemnation",
+        "tier": "core"
+      },
+      {
+        "quote": "dripping corpses on an imagined field, he said that he was their murderer",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "gruesome guilt image punctures abstract excuses",
+        "tier": "core"
+      }
+    ]
+  },
+  "p79-4": {
+    "plot": "H envies, resents dead",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "laurels",
+        "def": "honors, symbols of victory"
+      },
+      {
+        "word": "shams",
+        "def": "fakes, frauds"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He believed that he envied a corpse.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "extreme shame makes death seem preferable",
+        "tier": "core"
+      },
+      {
+        "quote": "killed by lucky chances, he said, before they had had opportunities to flee",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "questions whether war heroes earned glory",
+        "tier": "core"
+      },
+      {
+        "quote": "their crowns were stolen and their robes of glorious memories were shams",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "cynically dismisses traditional honor as luck",
+        "tier": "core"
+      }
+    ]
+  },
+  "p79-5": {
+    "plot": "H trusts army machine",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "contrivance",
+        "def": "mechanical device, gadget"
+      },
+      {
+        "word": "creed",
+        "def": "system of firm beliefs"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "mighty blue machine was certain; that it would make victories as a contrivance turns out buttons",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "industrial metaphor strips war of romance",
+        "tier": "core"
+      },
+      {
+        "quote": "He returned to the creed of soldiers.",
+        "category": "theme",
+        "sublabel": "T: Innocence",
+        "why": "blind faith in Union inevitability returns",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p79-6": {
+    "plot": "H tries inventing excuse",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "bethink",
+        "def": "think up, recall"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "tried to bethink him of a fine tale",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "shifts to protecting reputation with lies",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p80-1": {
+    "plot": "Tale to deflect derision",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "derision",
+        "def": "contemptuous ridicule, mockery"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "turn the expected shafts of derision",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "social mockery feels as lethal as weapons",
+        "tier": "core"
+      }
+    ]
+  },
+  "p80-2": {
+    "plot": "All H's lies fail",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "flimsy",
+        "def": "weak, easily disproved"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "experimented with many schemes, but threw them aside one by one as flimsy",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "paranoia destroys every alibi H invents",
+        "tier": "core"
+      }
+    ]
+  },
+  "p80-3": {
+    "plot": "H fears instant scorn",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "scorn",
+        "def": "open contempt, mockery"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "some arrow of scorn might lay him mentally low",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "social shame wounds deeper than bullets",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p80-4": {
+    "plot": "H imagines regiment mocking",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "sneers",
+        "def": "contemptuous, mocking smiles"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Where’s Henry Fleming? He run, didn’t ’e? Oh, my!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "vernacular speech sharpens imagined humiliation",
+        "tier": "core"
+      },
+      {
+        "quote": "laugh at his stammering hesitation",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "fears losing respect among fellow soldiers",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p80-5": {
+    "plot": "H dreads camp stares",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "insolent",
+        "def": "rude, boldly disrespectful"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "insolent and lingeringly cruel stares",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "agonizing paranoia of permanent public disgrace",
+        "tier": "core"
+      },
+      {
+        "quote": "“There he goes!”",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "imagined public shaming shout",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p80-6": {
+    "plot": "H becomes slang phrase",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "derisive",
+        "def": "mocking, expressing ridicule"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "the others all crowed and cackled",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "mocking soldiers sound like barnyard fowl",
+        "tier": "core"
+      },
+      {
+        "quote": "He was a slang phrase.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "blunt final sentence seals H's social ruin",
+        "tier": "core"
+      },
+      {
+        "quote": "wide, derisive grins",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "fear of comrades mockery",
+        "tier": "detail"
+      }
+    ]
+  }
+}

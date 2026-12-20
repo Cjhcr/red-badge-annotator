@@ -1,0 +1,831 @@
+{
+  "p69-1": {
+    "plot": "TM stands musing",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "musing",
+        "def": "lost in thought"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The tattered man stood musing.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "brief sentence slows post-death pace",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p69-2": {
+    "plot": "TM praises J’s nerve",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "jim-dandy",
+        "def": "remarkable, first-rate person"
+      },
+      {
+        "word": "docile",
+        "def": "submissive, easily moved"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Well, he was a reg’lar jim-dandy fer nerve, wa’n’t he,”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "authentic vernacular praises Jim’s grit",
+        "tier": "core"
+      },
+      {
+        "quote": "He thoughtfully poked one of the docile hands with his foot.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "unflinching physical detail of corpse",
+        "tier": "core"
+      },
+      {
+        "quote": "I wonner where he got ’is stren’th from?",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "wonders at Jim’s dying endurance",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p69-3": {
+    "plot": "H paralyzed by grief",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "brood",
+        "def": "dwell on dark thoughts"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "desired to screech out his grief",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "urge to scream meets silence",
+        "tier": "detail"
+      },
+      {
+        "quote": "his tongue lay dead in the tomb of his mouth",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "grief physically paralyzes Henry’s voice",
+        "tier": "core"
+      },
+      {
+        "quote": "threw himself again upon the ground and began to brood",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "childish collapse into helpless brooding",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p69-4": {
+    "plot": "TM muses again",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "The tattered man stood musing.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "echoes p69-1 to show stunned pause",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p69-5": {
+    "plot": "TM urges moving on",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "pardner",
+        "def": "partner, comrade"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "we might as well begin t’ look out fer ol’ number one",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "survival instinct overrides mourning corpse",
+        "tier": "core"
+      },
+      {
+        "quote": "He’s up an’ gone, ain’t ’e?",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "folksy understatement for Jim’s death",
+        "tier": "detail"
+      },
+      {
+        "quote": "I ain’t enjoying any great health m’self these days.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "dry irony masks fatal wounds",
+        "tier": "core"
+      }
+    ]
+  },
+  "p69-6": {
+    "plot": "H sees TM’s decline",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "swinging uncertainly on his legs and that his face had turned to a shade of blue",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "stark clinical signs of shock",
+        "tier": "core"
+      }
+    ]
+  },
+  "p69-7": {
+    "plot": "H fears TM dying",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“you ain’t goin’ t’—not you, too.”",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "Henry panics at another death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p69-8": {
+    "plot": "TM denies he’ll die",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "Nary",
+        "def": "not at all, never"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Nary die,”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "stubborn vernacular denies imminent death",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-1": {
+    "plot": "TM craves pea soup",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "dreamfully",
+        "def": "in a dazed trance"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“All I want is some pea soup an’ a good bed.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "humble domestic wish replaces glory",
+        "tier": "core"
+      },
+      {
+        "quote": "he repeated dreamfully.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "early delirium fogs tattered man",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-2": {
+    "plot": "H puzzles over J",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“I wonder where he came from. I left him over there.”",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "battlefield chaos disorients Henry’s sense",
+        "tier": "detail"
+      },
+      {
+        "quote": "turned toward the body as if to ask of it a question",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "corpse offers no heroic answers",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-3": {
+    "plot": "TM says leave corpse",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "there ain’t no use in our stayin’ here an’ tryin’ t’ ask him anything.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "blunt vernacular accepts death’s silence",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-4": {
+    "plot": "Both gaze at J",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "assent",
+        "def": "agreement, consent"
+      }
+    ],
+    "marks": []
+  },
+  "p70-5": {
+    "plot": "H murmurs farewell",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "The youth murmured something.",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "hushed murmur contrasts earlier rage",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-6": {
+    "plot": "TM repeats J praise",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Well, he was a jim-dandy, wa’n’t ’e?”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "repetitive dialect serves as eulogy",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-7": {
+    "plot": "They leave laughing corpse",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "stole softly, treading with their toes",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "tiptoeing silence out of dread",
+        "tier": "detail"
+      },
+      {
+        "quote": "It remained laughing there in the grass.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "macabre rictus mocks the living",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-8": {
+    "plot": "TM feels worse",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "suddenly breaking one of his little silences",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "ominous silence broken by pain",
+        "tier": "detail"
+      },
+      {
+        "quote": "“I’m commencin’ t’ feel pretty damn’ bad.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "repeated dialect signals failing strength",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-9": {
+    "plot": "H dreads another death",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "He wondered if he was to be the tortured witness of another grim encounter.",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "filters scene through Henry’s dread",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-10": {
+    "plot": "TM cites his children",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "swad",
+        "def": "large crowd or bunch"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "No, sir! Nary die! I can’t!",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "clings fiercely to life despite wounds",
+        "tier": "core"
+      },
+      {
+        "quote": "Ye’d oughta see th’ swad a’ chil’ren I’ve got, an’ all like that.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "family talk humanizes dying soldier",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-11": {
+    "plot": "TM tries to joke",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "by the shadow of a smile that he was making some kind of fun",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "quiet humor masks mortal suffering",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p70-12": {
+    "plot": "TM rambles about dying",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "plodded",
+        "def": "walked heavily, slowly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "I’d jest flop down, I would.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "deflates death into plain collapse",
+        "tier": "core"
+      }
+    ]
+  },
+  "p70-13": {
+    "plot": "TM mentions Tom Jamison",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "allus",
+        "def": "always (dialect)"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "Yeh know Tom Jamison, he lives next door t’ me up home.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "rambling home anecdote shows delirium",
+        "tier": "core"
+      }
+    ]
+  },
+  "p71-1": {
+    "plot": "TM tells wound story",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "beller",
+        "def": "bellow, shout loudly"
+      },
+      {
+        "word": "cotch",
+        "def": "caught, got hit"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "I put up m’ hand t’ m’ head an’ when I looked at m’ fingers, I seen, sure ’nough, I was shot.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "blunt account of head wound",
+        "tier": "core"
+      },
+      {
+        "quote": "I got skeared when they was all a-shootin’ b’hind me an’ I run t’ beat all",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "honest vernacular admits battle fear",
+        "tier": "core"
+      },
+      {
+        "quote": "I’ve an idee I’d a’ been fightin’ yit, if t’wasn’t fer Tom Jamison.",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "unassuming bravery contrasts Henry’s flight",
+        "tier": "core"
+      }
+    ]
+  },
+  "p71-2": {
+    "plot": "TM admits two wounds",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“There’s two of ’em—little ones—but they’re beginnin’ t’ have fun with me now.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "stoic understatement for fatal bullets",
+        "tier": "core"
+      },
+      {
+        "quote": "I don’t b’lieve I kin walk much furder.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "quiet dialect signals nearing collapse",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p71-3": {
+    "plot": "TM asks H’s wound",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "peek’ed",
+        "def": "pale, sickly looking"
+      },
+      {
+        "word": "harangue",
+        "def": "long, rambling speech"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "It might be inside mostly, an’ them plays thunder. Where is it located?",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "innocent concern stabs Henry’s guilt",
+        "tier": "core"
+      },
+      {
+        "quote": "Yes, he was dead—stone dead.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "blunt anecdote of sudden death",
+        "tier": "detail"
+      },
+      {
+        "quote": "Yeh might have some queer kind ’a hurt yerself. Yeh can’t never tell. Where is your’n located?",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "repeated question exposes Henry’s shame",
+        "tier": "core"
+      }
+    ]
+  },
+  "p71-4": {
+    "plot": "H snaps at TM",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "exasperation",
+        "def": "intense irritation, anger"
+      },
+      {
+        "word": "menace",
+        "def": "threatening manner"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "enraged against the tattered man, and could have strangled him",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "shame twists into violent resentment",
+        "tier": "core"
+      },
+      {
+        "quote": "upraising the ghost of shame on the stick of their curiosity",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "innocent questions expose cowardice",
+        "tier": "core"
+      },
+      {
+        "quote": "turned toward the tattered man as one at bay",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "cornered-prey idiom shows defensive panic",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-1": {
+    "plot": "TM replies in despair",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "little accent of despair in his voice",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "wounded man hurt by Henry’s hostility",
+        "tier": "detail"
+      },
+      {
+        "quote": "“Lord knows I’ve gota ’nough m’ own t’ tend to.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "humble vernacular highlights Henry’s cruelty",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-2": {
+    "plot": "H coldly says good-by",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "contempt",
+        "def": "scorn, disdain"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "casting glances of hatred and contempt at the tattered man",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "guilt breeds cruelty toward witness",
+        "tier": "core"
+      },
+      {
+        "quote": "spoke in a hard voice. “Good-by,” he said.",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "abandons dying comrade to save pride",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-3": {
+    "plot": "Delirious TM calls Tom",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "floundering",
+        "def": "struggling clumsily, confused"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "beginning to act dumb and animal-like",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "dying soldier reduced to beast",
+        "tier": "core"
+      },
+      {
+        "quote": "“Now—now—look—a—here, you Tom Jamison—now—I won’t have this—this here won’t do.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "broken dashes capture delirious confusion",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-4": {
+    "plot": "H points vaguely away",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "pointed vaguely. “Over there,”",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "evasive gesture avoids dying man",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p72-5": {
+    "plot": "TM begs to help",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "trompin’",
+        "def": "tramping, walking heavily"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "His head was hanging forward and his words were slurred.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "unsparing portrait of dying delirium",
+        "tier": "core"
+      },
+      {
+        "quote": "Yeh wanta leave me take keer of yeh, Tom Jamison.",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "dying man still prioritizes comrade’s care",
+        "tier": "core"
+      },
+      {
+        "quote": "it ain’t—ain’t—ain’t right—it ain’t.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "stammering dashes echo moral indictment",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-6": {
+    "plot": "H abandons bleating TM",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "plaintively",
+        "def": "mournfully, sadly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "the youth climbed a fence and started away",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "cruelly deserts helpless dying soldier",
+        "tier": "core"
+      },
+      {
+        "quote": "tattered man bleating plaintively",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "sheep-like cry stresses helplessness",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-7": {
+    "plot": "H snaps back angrily",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "faced about angrily. “What?”",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "defensive anger masks deep guilt",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p72-8": {
+    "plot": "TM trails off deliriously",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Look—a—here, now, Tom Jamison—now—it ain’t—”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "broken trail-off shows fading consciousness",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-9": {
+    "plot": "TM wanders field helplessly",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "saw the tattered man wandering about helplessly in the field",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "haunting image of Henry’s abandonment",
+        "tier": "core"
+      }
+    ]
+  },
+  "p72-10": {
+    "plot": "H envies the dead",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "strewn",
+        "def": "scattered, spread around"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "He now thought that he wished he was dead.",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "ironic phrasing hints self-dramatizing guilt",
+        "tier": "core"
+      },
+      {
+        "quote": "envied those men whose bodies lay strewn over the grass",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "shame makes death seem preferable",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p72-11": {
+    "plot": "H fears crime exposed",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "pitilessly",
+        "def": "mercilessly, without pity"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "simple questions of the tattered man had been knife thrusts to him",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "innocent concern feels like attack",
+        "tier": "core"
+      },
+      {
+        "quote": "society that probes pitilessly at secrets until all is apparent",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "fears public judgment of cowardice",
+        "tier": "core"
+      },
+      {
+        "quote": "could not keep his crime",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "Henry views desertion as crime",
+        "tier": "core"
+      }
+    ]
+  },
+  "p73-1": {
+    "plot": "H dreads exposure’s arrows",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "vigilance",
+        "def": "constant watchful care"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "arrows which cloud the air and are constantly pricking, discovering, proclaiming",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "non-human arrows proclaim hidden secrets",
+        "tier": "core"
+      },
+      {
+        "quote": "not within the power of vigilance",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "paranoid certainty of eventual exposure",
+        "tier": "core"
+      },
+      {
+        "quote": "He admitted that he could not defend himself against this agency.",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "helpless against moral exposure",
+        "tier": "detail"
+      }
+    ]
+  }
+}

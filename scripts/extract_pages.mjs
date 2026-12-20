@@ -35,14 +35,44 @@ const ANCHORS = [
   { page: 60, chapter: 8, anchor: 'The melancholy march', displayEnd: 'The melancholy march' },
   { page: 61, chapter: 8, anchor: 'got square at it.', displayEnd: 'got square at it.' },
   { page: 62, chapter: 8, anchor: 'him in astonishment.', displayEnd: 'him in astonishment.' },
+
+  { page: 63, chapter: 9, anchor: 'the passion of his wounds.', displayEnd: 'the passion of his wounds.' },
+  { page: 64, chapter: 9, anchor: 'in a shaking whisper:', displayEnd: 'in a shaking whisper—' },
+  { page: 65, chapter: 9, anchor: 'five minutes—yeh', displayEnd: 'five minutes—yeh' },
+  { page: 66, chapter: 9, anchor: 'Leave me be for a minnit.”', displayEnd: 'Leave me be fer a minnit.”' },
+  { page: 67, chapter: 9, anchor: 'of his awful face.', displayEnd: 'of his awful face.' },
+  { page: 68, chapter: 9, anchor: 'the sky like a wafer.', displayEnd: 'the sky like a wafer.' },
+
+  { page: 69, chapter: 10, anchor: 'die,” he said.', displayEnd: 'die,” he said.' },
+  { page: 70, chapter: 10, anchor: "we was a-fightin'", displayEnd: "we was a-fightin’" },
+  { page: 71, chapter: 10, anchor: 'with desperate menace.', displayEnd: 'with desperate menace.' },
+  { page: 72, chapter: 10, anchor: 'not keep his crime', displayEnd: 'not keep his crime' },
+  { page: 73, chapter: 10, anchor: 'power of vigilance.', displayEnd: 'power of vigilance.' },
+
+  { page: 74, chapter: 11, anchor: 'of a serpent.', displayEnd: 'of a serpent.' },
+  { page: 75, chapter: 11, anchor: 'desperate figure', displayEnd: ', desperate figure' },
+  { page: 76, chapter: 11, anchor: 'through some lies.', displayEnd: 'through some lies.' },
+  { page: 77, chapter: 11, anchor: 'men of courage,', displayEnd: 'men of courage,' },
+  { page: 78, chapter: 11, anchor: 'despicable, he', displayEnd: 'despicable, he' },
+  { page: 79, chapter: 11, anchor: 'of a fine tale', displayEnd: 'of a fine tale' },
+  { page: 80, chapter: 11, anchor: 'a slang phrase.', displayEnd: 'a slang phrase.' },
+
+  { page: 81, chapter: 12, anchor: 'hymn, but', displayEnd: 'hymn, but' },
+  { page: 82, chapter: 12, anchor: 'He adroitly', displayEnd: 'He adroitly' },
+  { page: 83, chapter: 12, anchor: 'The officer', displayEnd: 'The officer' },
+  { page: 84, chapter: 12, anchor: 'with anxiety,', displayEnd: 'with anxiety,' },
+  { page: 85, chapter: 12, anchor: 'bad way, boy?”', displayEnd: 'bad way, boy?”' },
+  { page: 86, chapter: 12, anchor: "an' while we", displayEnd: "an’ while we" },
+  { page: 87, chapter: 12, anchor: 'once seen his face.', displayEnd: 'once seen his face.' },
 ];
 
 function anchorToRegex(anchor) {
-  // Handle gun-locks vs Gun locks, curly apostrophes, em-dashes, and line wraps
+  // Handle gun-locks vs Gun locks, curly quotes/apostrophes, em-dashes, and line wraps
   const escaped = anchor
     .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-    .replace(/['\u2019]/g, "['\\u2019]")
-    .replace(/[-\u2014]/g, '(?:[-\\u2014]|\\s+)')
+    .replace(/['\u2018\u2019]/g, "['\\u2018\\u2019]")
+    .replace(/["\u201C\u201D]/g, '["\\u201C\\u201D]')
+    .replace(/[-\u2014]/g, '\\s*(?:[-\\u2014]+|\\s+)\\s*')
     .replace(/\s+/g, '\\s+');
   return new RegExp(escaped, 'gi');
 }
@@ -63,12 +93,12 @@ async function main() {
   const offsetBase = 2000;
   const body = raw.slice(offsetBase);
   const c5 = body.indexOf('Chapter V.');
-  const c9 = body.indexOf('Chapter IX.');
-  if (c5 < 0 || c9 < 0) {
-    throw new Error(`Could not locate Chapter V. (${c5}) or Chapter IX. (${c9})`);
+  const c13 = body.indexOf('Chapter XIII.');
+  if (c5 < 0 || c13 < 0) {
+    throw new Error(`Could not locate Chapter V. (${c5}) or Chapter XIII. (${c13})`);
   }
 
-  const ch5to8 = body.slice(c5, c9);
+  const ch5to12 = body.slice(c5, c13);
   const pages = [];
   let cursor = 0;
   let prevEndedMidPara = false;
@@ -76,19 +106,15 @@ async function main() {
   for (const item of ANCHORS) {
     const re = anchorToRegex(item.anchor);
     re.lastIndex = cursor;
-    const match = re.exec(ch5to8);
+    const match = re.exec(ch5to12);
     if (!match) {
       throw new Error(`Anchor not found for p.${item.page}: "${item.anchor}" from cursor ${cursor}`);
     }
     const endIdx = match.index + match[0].length;
-    let slice = ch5to8.slice(cursor, endIdx);
+    let slice = ch5to12.slice(cursor, endIdx);
 
-    // Check if there is trailing punctuation right after match (e.g. period or quote) if anchor didn't include it
-    // Specifically for p.43 "so much devilment." and p.56 "guarding edifice." and p.61 "him in astonishment."
-    // Those anchors already include the period!
-
-    // Check if the next character after endIdx in ch5to8 is NOT a paragraph break
-    const afterSlice = ch5to8.slice(endIdx, endIdx + 6);
+    // Check if the next character after endIdx in ch5to12 is NOT a paragraph break
+    const afterSlice = ch5to12.slice(endIdx, endIdx + 6);
     const endsMidPara = !/^(\s*\r?\n\s*\r?\n|\s*$)/.test(afterSlice);
 
     // Extract optional chapter header
@@ -96,7 +122,7 @@ async function main() {
     const trimmedLeading = slice.replace(/^\s+/, '');
     const chapMatch = trimmedLeading.match(/^(Chapter\s+[IVX]+\.)\s*/);
     if (chapMatch) {
-      const romanToNum = { V: 5, VI: 6, VII: 7, VIII: 8 };
+      const romanToNum = { V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12 };
       const rom = chapMatch[1].replace('Chapter ', '').replace('.', '');
       chapterHeader = `CHAPTER ${romanToNum[rom] || rom}`;
       slice = trimmedLeading.slice(chapMatch[0].length);
@@ -124,7 +150,7 @@ async function main() {
     prevEndedMidPara = endsMidPara;
   }
 
-  const tail = ch5to8.slice(cursor).trim();
+  const tail = ch5to12.slice(cursor).trim();
   const outPath = path.join(DATA_DIR, 'pages_skeleton.json');
   fs.writeFileSync(outPath, JSON.stringify(pages, null, 2), 'utf8');
 

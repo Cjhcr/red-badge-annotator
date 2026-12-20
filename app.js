@@ -28,6 +28,26 @@
       chain: 'Battle roar → H drawn back ("war machine") → Joins wounded stream → Meets tattered soldier → Shamed (no wound)',
       focus: 'M: Red (blood + envy of wounds) | Realism: gritty agony',
     },
+    68: {
+      chapter: 9,
+      chain: 'H envies "red badge" → Finds dying Jim → Spectral march + fears wheels → Grotesque death dance → Sun = "wafer"',
+      focus: 'M: Red (badge / wafer sun) | T: Nat (indifferent sky) | Realism: anti-rom. death',
+    },
+    73: {
+      chapter: 10,
+      chain: 'TM rambles ("Nary die") → Probes H\'s wound → H snaps + abandons delirious TM in field → Guilt ↑ ("crime" exposed)',
+      focus: 'T: Self-pres > Empathy | Realism: psych (shame/paranoia) + dialect',
+    },
+    80: {
+      chapter: 11,
+      chain: 'Column marches ("serpent") → H daydreams heroism ≠ hunger/no rifle → Wishes Union LOSES → Fears ridicule ("slang phrase")',
+      focus: 'Realism: psych (ego/rationalization) | T: Manliness (fragile image)',
+    },
+    87: {
+      chapter: 12,
+      chain: 'Union stampedes → H grabs runner → Rifle butt smashes H\'s head (= ironic "red badge") → Cheery soldier guides H to 304th',
+      focus: 'Irony: coward\'s wound = "red badge" | M: Red (blood) | T: Courage (unearned)',
+    },
   };
 
   const DEFAULT_COLORS = {
@@ -183,8 +203,10 @@
   }
 
   function renderPageStrip() {
+    const cur = getPageObj();
+    const chapPages = DATA.pages.filter((p) => p.chapter === cur.chapter);
     const frag = document.createDocumentFragment();
-    for (const p of DATA.pages) {
+    for (const p of chapPages) {
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'page-pill';
@@ -672,7 +694,7 @@
     showToast('已恢復預設四色');
   });
 
-  // Search across all 26 pages
+  // Search across all 51 pages
   searchInput.addEventListener('input', () => {
     const q = searchInput.value.trim().toLowerCase();
     if (q.length < 2) {

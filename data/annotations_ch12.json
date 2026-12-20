@@ -1,0 +1,1112 @@
+{
+  "p81-1": {
+    "plot": "Union column flees stampede",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "entanglements",
+        "def": "trapping obstacles, snares"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "dark waves of men come sweeping out of the woods",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "retreating army becomes natural force",
+        "tier": "detail"
+      },
+      {
+        "quote": "steel fibers had been washed from their hearts",
+        "category": "theme",
+        "sublabel": "T: Courage",
+        "why": "courage dissolves instantly in panic",
+        "tier": "core"
+      },
+      {
+        "quote": "charged down upon him like terrified buffaloes",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "fleeing soldiers reduced to stampeding beasts",
+        "tier": "core"
+      }
+    ]
+  },
+  "p81-2": {
+    "plot": "Cannon clamor behind smoke",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "interminable",
+        "def": "endless, ceaseless"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "distant pink glare",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "reddish battle glow through smoke",
+        "tier": "detail"
+      },
+      {
+        "quote": "voices of the cannon were clamoring in interminable chorus",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "cannon given human voices clamoring",
+        "tier": "core"
+      }
+    ]
+  },
+  "p81-3": {
+    "plot": "H abandons self-justifications",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "horrorstricken",
+        "def": "overwhelmed with dread"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "threw aside his mental pamphlets on the philosophy of the retreated",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "crisis shatters H’s self-serving rationalizations",
+        "tier": "core"
+      }
+    ]
+  },
+  "p81-4": {
+    "plot": "H imagines war devouring",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "invincible",
+        "def": "unconquerable, unstoppable"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "The fight was lost.",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "free indirect panic from H’s view",
+        "tier": "detail"
+      },
+      {
+        "quote": "dragons were coming with invincible strides",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "enemy imagined as monstrous beasts",
+        "tier": "detail"
+      },
+      {
+        "quote": "War, the red animal, war, the blood-swollen god, would have bloated fill",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "blood-soaked personification of ravenous war",
+        "tier": "core"
+      }
+    ]
+  },
+  "p81-5": {
+    "plot": "H wants heroic speech",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "rallying",
+        "def": "reuniting, rousing courage"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "impulse to make a rallying speech, to sing a battle hymn",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "romantic heroism undercut by reality",
+        "tier": "core"
+      }
+    ]
+  },
+  "p82-1": {
+    "plot": "H stammers helpless question",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Why—why—what—what’s th’ matter?”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "stammering vernacular punctures heroic impulse",
+        "tier": "core"
+      }
+    ]
+  },
+  "p82-2": {
+    "plot": "Panicked men ignore H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "blanched",
+        "def": "pale with fear"
+      },
+      {
+        "word": "heedless",
+        "def": "unaware, ignoring completely"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "leaping and scampering all about him",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "frightened men scurry like animals",
+        "tier": "detail"
+      },
+      {
+        "quote": "as they galloped along",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "stampeding soldiers compared to horses",
+        "tier": "detail"
+      },
+      {
+        "quote": "His incoherent questions were lost.",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "voice swallowed by chaotic rout",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p82-3": {
+    "plot": "Huge soldier weeps wildly",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "gabbled",
+        "def": "chattered rapidly, nonsensically"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Say, where de plank road? Where de plank road!”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "authentic panicked speech in rout",
+        "tier": "detail"
+      },
+      {
+        "quote": "It was as if he had lost a child. He wept in his pain and dismay.",
+        "category": "theme",
+        "sublabel": "T: Manliness",
+        "why": "huge soldier breaks down weeping",
+        "tier": "core"
+      }
+    ]
+  },
+  "p82-4": {
+    "plot": "Chaos erases all direction",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "gloom",
+        "def": "deep gathering darkness"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "artillery booming, forward, rearward, and on the flanks",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "surrounding gunfire destroys spatial orientation",
+        "tier": "detail"
+      },
+      {
+        "quote": "thousand wild questions, but no one made answers",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "war shown as senseless confusion",
+        "tier": "core"
+      }
+    ]
+  },
+  "p82-5": {
+    "plot": "H grabs fleeing soldier",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "interrogations",
+        "def": "urgent, repeated questions"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "finally clutched a man by the arm",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "desperate grab triggers violent panic",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p82-6": {
+    "plot": "H stammers at soldier",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "balking",
+        "def": "hesitating, refusing action"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Why—why—” stammered the youth",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "broken dashes mirror breathless confusion",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p82-7": {
+    "plot": "Terrified soldier drags H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "livid",
+        "def": "grayish-blue with terror"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Let go me! Let go me!”",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "raw survival panic overrides comradeship",
+        "tier": "core"
+      },
+      {
+        "quote": "face was livid and his eyes were rolling uncontrolled",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "visceral physical portrait of terror",
+        "tier": "core"
+      }
+    ]
+  },
+  "p82-8": {
+    "plot": "Soldier screams for release",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Let go me! Let go me!”",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "repetition escalates frantic terror",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p82-9": {
+    "plot": "H still stutters helplessly",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Why—why—” stuttered the youth.",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "helpless stammer highlights H’s immaturity",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p82-10": {
+    "plot": "Soldier snarls in rage",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "lurid",
+        "def": "fierce, wild, glaring"
+      },
+      {
+        "word": "adroitly",
+        "def": "skillfully, swiftly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "“Well, then!” bawled the man in a lurid rage.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "fear instantly mutates into brutal violence",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p83-1": {
+    "plot": "Rifle crushes H’s head",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "and fiercely swung his rifle. It crushed upon the youth’s head.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "ironic fake red badge from coward",
+        "tier": "core"
+      },
+      {
+        "quote": "The man ran on.",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "panicked soldier abandons H without remorse",
+        "tier": "core"
+      }
+    ]
+  },
+  "p83-2": {
+    "plot": "H stunned by blow",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "smitten",
+        "def": "struck hard, knocked out"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "fingers had turned to paste",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "visceral image of sudden limpness",
+        "tier": "detail"
+      },
+      {
+        "quote": "deafening rumble of thunder within his head",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "internal concussion roars like storm",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p83-3": {
+    "plot": "H collapses writhing down",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "writhing",
+        "def": "twisting in pain"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "legs seemed to die. He sank writhing to the ground.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "unflinching physical collapse from concussion",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p83-4": {
+    "plot": "Sinister struggle to rise",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "sinister",
+        "def": "ominous, threatening harm"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "There was a sinister struggle.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "short lone sentence heightens dread",
+        "tier": "core"
+      }
+    ]
+  },
+  "p83-5": {
+    "plot": "H falls groaning repeatedly",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "pallor",
+        "def": "unhealthy pale color"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "face was of a clammy pallor. Deep groans were wrenched from him.",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "raw bodily agony without romantic dignity",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p83-6": {
+    "plot": "H lurches upright awkwardly",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "lurching",
+        "def": "staggering unsteadily forward"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "like a babe trying to walk",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "injury reduces H to infant helplessness",
+        "tier": "core"
+      }
+    ]
+  },
+  "p83-7": {
+    "plot": "H fights fainting urge",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "swoon",
+        "def": "faint, lose consciousness"
+      },
+      {
+        "word": "unmolested",
+        "def": "undisturbed, left alone"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "fought an intense battle with his body",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "willpower struggles against collapsing body",
+        "tier": "detail"
+      },
+      {
+        "quote": "He went tall soldier fashion.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "echoes Jim Conklin’s dying walk",
+        "tier": "core"
+      },
+      {
+        "quote": "imagined secluded spots where he could fall and be unmolested",
+        "category": "theme",
+        "sublabel": "T: Self-pres",
+        "why": "instinct to hide like wounded animal",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p83-8": {
+    "plot": "H touches bloody wound",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "dabbled",
+        "def": "spotted, wet with liquid"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "scratching pain of the contact made him draw a long breath through his clinched teeth",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "sharp sensory detail of head wound",
+        "tier": "detail"
+      },
+      {
+        "quote": "His fingers were dabbled with blood. He regarded them with a fixed stare.",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "H sees his ironic red badge",
+        "tier": "core"
+      }
+    ]
+  },
+  "p83-9": {
+    "plot": "Artillery rushes past H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "besplashed",
+        "def": "splattered with mud"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "grumble of jolted cannon",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "low mechanical rumble of moving guns",
+        "tier": "detail"
+      },
+      {
+        "quote": "scurrying horses were lashed toward the front",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "chaotic urgency of battle logistics",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p84-1": {
+    "plot": "Guns reluctantly follow teams",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "gauntleted",
+        "def": "wearing heavy gloves"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "guns followed the teams with an air of unwillingness, of being dragged by the heels",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "cannon resist like stubborn humans",
+        "tier": "core"
+      }
+    ]
+  },
+  "p84-2": {
+    "plot": "Officers curse in roadblock",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "fishwives",
+        "def": "loud, scolding women"
+      },
+      {
+        "word": "altercation",
+        "def": "noisy, heated argument"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "officers of the scattered infantry were cursing and railing like fishwives",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "commanders sound petty, not noble",
+        "tier": "core"
+      },
+      {
+        "quote": "scolding voices could be heard above the din",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "bickering rises over chaotic noise",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p84-3": {
+    "plot": "Artillery gathers like conference",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "artillery were assembling as if for a conference",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "guns meet like deliberating people",
+        "tier": "core"
+      }
+    ]
+  },
+  "p84-4": {
+    "plot": "Dusk smothers red sky",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "One cloud lay along the western sky partly smothering the red.",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "fading sunset mirrors ebbing battle",
+        "tier": "core"
+      },
+      {
+        "quote": "lines of forest were long purple shadows",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "calm evening indifference contrasts chaos",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p84-5": {
+    "plot": "Guns roar behind H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "remonstrance",
+        "def": "forceful protest, outcry"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "imagined them shaking in black rage. They belched and howled like brass devils",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "cannon rage, belch, howl furiously",
+        "tier": "core"
+      },
+      {
+        "quote": "shattering peal of opposing infantry",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "violent gunfire breaks evening hush",
+        "tier": "detail"
+      },
+      {
+        "quote": "sheets of orange light illumine the shadowy distance",
+        "category": "motif",
+        "sublabel": "M: Red",
+        "why": "fiery flashes paint dark horizon",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p84-6": {
+    "plot": "H hurries through dusk",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "gesticulating",
+        "def": "waving arms excitedly"
+      },
+      {
+        "word": "ruck",
+        "def": "jumbled crowd, mass"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "purple darkness was filled with men who lectured and jabbered",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "anxious chatter fills darkening woods",
+        "tier": "detail"
+      },
+      {
+        "quote": "blue and somber sky",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adjective 'somber' on sky",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p84-7": {
+    "plot": "Roadway choked with wreckage",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "bowlders",
+        "def": "large rocks, boulders"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "choked with the bodies of horses and splintered parts of war machines",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "stark debris of retreat’s aftermath",
+        "tier": "core"
+      }
+    ]
+  },
+  "p84-8": {
+    "plot": "H fears jarring wound",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "precautions",
+        "def": "careful preventative steps"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "held his head very still and took many precautions against stumbling",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "anxious hyper-focus on bodily injury",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-1": {
+    "plot": "H dreads dark missteps",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "face was pinched and drawn in anticipation of the pain",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "fear of pain dominates H’s mind",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-2": {
+    "plot": "H obsesses over bleeding",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "inadequate",
+        "def": "too weak, insufficient"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "cool, liquid feeling about it and he imagined blood moving slowly down under his hair",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "tactile sensation of oozing blood",
+        "tier": "core"
+      },
+      {
+        "quote": "head seemed swollen to a size that made him think his neck to be inadequate",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "concussion distorts H’s body perception",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-3": {
+    "plot": "Wound’s silence frightens H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "worriment",
+        "def": "anxious distress, worry"
+      },
+      {
+        "word": "ominously",
+        "def": "threateningly, darkly"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "new silence of his wound made much worriment",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "numb quiet feels more ominous",
+        "tier": "detail"
+      },
+      {
+        "quote": "blistering voices of pain that had called out from his scalp",
+        "category": "pers_anthro",
+        "sublabel": "Anthro.",
+        "why": "pain given human voices calling",
+        "tier": "detail"
+      },
+      {
+        "quote": "imagined terrible fingers that clutched into his brain",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "feverish dread invents internal horror",
+        "tier": "core"
+      }
+    ]
+  },
+  "p85-4": {
+    "plot": "H remembers home fondly",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "bethought",
+        "def": "recalled, thought of"
+      },
+      {
+        "word": "swash",
+        "def": "rushing splash of water"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "meals his mother had cooked at home",
+        "category": "theme",
+        "sublabel": "T: Innocence",
+        "why": "longing for safe domestic childhood",
+        "tier": "core"
+      },
+      {
+        "quote": "school-house to the bank of a shaded pool",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "boyhood memory contrasts bloody war",
+        "tier": "core"
+      },
+      {
+        "quote": "leaves of the overhanging maple rustled with melody in the wind of youthful summer",
+        "category": "theme",
+        "sublabel": "T: Nat",
+        "why": "gentle remembered nature vs harsh war",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-5": {
+    "plot": "Weariness overcomes shuffling H",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "stooped",
+        "def": "bent forward, hunched"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "head hung forward and his shoulders were stooped as if he were bearing a great bundle",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "exhaustion weighs down H physically",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-6": {
+    "plot": "H’s body begs rest",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "haven",
+        "def": "safe shelter, refuge"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "body persisted in rebellion and his senses nagged at him like pampered babies",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "whining body mirrors childish weakness",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p85-7": {
+    "plot": "CS greets wounded H",
+    "bracket": true,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Yeh seem t’ be in a pretty bad way, boy?”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "warm vernacular introduces cheery soldier",
+        "tier": "core"
+      }
+    ]
+  },
+  "p86-1": {
+    "plot": "H grunts thick assent",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "assented",
+        "def": "agreed, said yes"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "assented with thick tongue. “Uh!”",
+        "category": "realism",
+        "sublabel": "Realism: gritty",
+        "why": "dazed grunt shows severe exhaustion",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p86-2": {
+    "plot": "CS supports staggering H",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“I’m goin’ your way. Th’ hull gang is goin’ your way. An’ I guess I kin give yeh a lift.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "folksy camaraderie steadies lost H",
+        "tier": "detail"
+      },
+      {
+        "quote": "began to walk like a drunken man and his friend",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "homely simile deflates war tragedy",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p86-3": {
+    "plot": "CS chatters about battle",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "provost-guards",
+        "def": "military police guards"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "assisted him with the replies like one manipulating the mind of a child",
+        "category": "motif",
+        "sublabel": "M: Youth/Mat",
+        "why": "H passively guided like a child",
+        "tier": "detail"
+      },
+      {
+        "quote": "There was shootin’ here an’ shootin’ there, an’ hollerin’ here an’ hollerin’ there, in th’ damn’ darkness, until I couldn’t tell t’ save m’ soul which side I was on.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "vernacular captures chaotic fog of war",
+        "tier": "core"
+      },
+      {
+        "quote": "He won’t be talkin’ so big about his reputation an’ all when they go t’ sawin’ off his leg.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "amputation mocks officer’s pride and glory",
+        "tier": "core"
+      }
+    ]
+  },
+  "p87-1": {
+    "plot": "CS tells Jack’s death",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "‘Ah, go t’ hell an’ find th’ road t’ th’ river!’ An’ jest then a shot slapped him bang on th’ side th’ head.",
+        "category": "realism",
+        "sublabel": "Realism: anti-rom.",
+        "why": "blunt, unheroic last words before death",
+        "tier": "core"
+      },
+      {
+        "quote": "Them was his last words.",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "matter-of-fact speech normalizes sudden death",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p87-2": {
+    "plot": "CS navigates dark forest",
+    "bracket": false,
+    "vocab": [
+      {
+        "word": "gamin",
+        "def": "street-smart urchin"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "seemed to the youth to possess a wand of a magic kind",
+        "category": "realism",
+        "sublabel": "Realism: 3rd limited",
+        "why": "dazed H perceives guide as magical",
+        "tier": "core"
+      },
+      {
+        "quote": "beat ways and means out of sullen things",
+        "category": "pers_anthro",
+        "sublabel": "Pers.",
+        "why": "human adjective 'sullen' on obstacles",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p87-3": {
+    "plot": "CS finds 304th campfire",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "forest seemed a vast hive of men buzzing about in frantic circles",
+        "category": "motif",
+        "sublabel": "M: Animal",
+        "why": "lost soldiers compared to frantic bees",
+        "tier": "core"
+      },
+      {
+        "quote": "“Ah, there yeh are! See that fire?”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "cheerful voice delivers H safely",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p87-4": {
+    "plot": "H nods dazedly",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "The youth nodded stupidly.",
+        "category": "realism",
+        "sublabel": "Realism: syntax/mood",
+        "why": "blunt four-word beat shows numbness",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p87-5": {
+    "plot": "CS bids H goodbye",
+    "bracket": false,
+    "vocab": [],
+    "marks": [
+      {
+        "quote": "“Well, there’s where your reg’ment is. An’ now, good-by, ol’ boy, good luck t’ yeh.”",
+        "category": "realism",
+        "sublabel": "Realism: dialect",
+        "why": "warm parting restores H to regiment",
+        "tier": "detail"
+      }
+    ]
+  },
+  "p87-6": {
+    "plot": "CS leaves unseen face",
+    "bracket": true,
+    "vocab": [
+      {
+        "word": "languid",
+        "def": "weak, drained of energy"
+      },
+      {
+        "word": "audacious",
+        "def": "bold, fearless"
+      }
+    ],
+    "marks": [
+      {
+        "quote": "cheerful and audacious whistling as the man strode away",
+        "category": "motif",
+        "sublabel": "M: Noise/Sil",
+        "why": "whistling defies war’s dark gloom",
+        "tier": "core"
+      },
+      {
+        "quote": "it suddenly occurred to the youth that he had not once seen his face.",
+        "category": "realism",
+        "sublabel": "Realism: psych",
+        "why": "mysterious faceless guide feels almost mythic",
+        "tier": "core"
+      }
+    ]
+  }
+}
